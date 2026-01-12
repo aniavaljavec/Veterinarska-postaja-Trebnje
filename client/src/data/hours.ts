@@ -16,8 +16,8 @@ export const workingHours: WorkingHours[] = [
 ];
 
 export const emergencyContacts = {
-  mainPhone: "07 348 21 22",
-  emergencyPhone: "07 348 21 22",
+  mainPhone: "07 348 21 20",
+  emergencyPhone: "07 348 21 20",
   email: "info@veterina-trebnje.si",
 };
 
