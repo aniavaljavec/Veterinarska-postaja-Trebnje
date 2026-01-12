@@ -1,5 +1,5 @@
 import { Link, useLocation } from "wouter";
-import { Menu, Phone, X } from "lucide-react";
+import { Menu, Phone, X, Facebook, Instagram } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -22,18 +22,43 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="bg-primary">
+      <div className="bg-primary py-2 text-xs font-medium text-white sm:text-sm">
         <Container>
-          <div className="flex items-center justify-center gap-2 py-2 text-sm font-medium sm:justify-end text-[#2E3A3F]">
-            <Phone className="h-4 w-4" />
-            <span>Dežurni veterinar:</span>
-            <a
-              href={`tel:${emergencyContacts.emergencyPhone.replace(/\s/g, "")}`}
-              className="underline-offset-2 hover:underline"
-              data-testid="link-emergency-phone"
-            >
-              {emergencyContacts.emergencyPhone}
-            </a>
+          <div className="flex flex-col items-center justify-between gap-2 sm:flex-row">
+            <div className="flex items-center gap-3">
+              <span>PON-PET: 7-19 SOB: 8-12</span>
+              <div className="hidden h-4 w-[1px] bg-white/30 sm:block" />
+              <div className="flex items-center gap-2">
+                <a
+                  href="https://www.facebook.com/profile.php?id=100049634306931&locale=sl_SI"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full bg-white/20 p-1 transition-colors hover:bg-white/40"
+                  aria-label="Facebook"
+                >
+                  <Facebook className="h-3.5 w-3.5" />
+                </a>
+                <a
+                  href="https://www.instagram.com/veterinatrebnje/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full bg-white/20 p-1 transition-colors hover:bg-white/40"
+                  aria-label="Instagram"
+                >
+                  <Instagram className="h-3.5 w-3.5" />
+                </a>
+              </div>
+            </div>
+            <div className="flex items-center gap-2">
+              <Phone className="h-4 w-4" />
+              <a
+                href="tel:+38673482122"
+                className="hover:underline"
+                data-testid="link-header-phone"
+              >
+                07 348 21 22
+              </a>
+            </div>
           </div>
         </Container>
       </div>
