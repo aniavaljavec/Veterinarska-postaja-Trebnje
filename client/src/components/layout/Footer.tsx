@@ -27,7 +27,7 @@ export function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-[#4A90A4] shrink-0 mt-0.5" />
                 <div className="text-base text-slate-600 leading-snug">
-                  <p>{clinicAddress.street}</p>
+                  <p className="text-[14px]">{clinicAddress.street}</p>
                   <p>{clinicAddress.city}</p>
                 </div>
               </div>
