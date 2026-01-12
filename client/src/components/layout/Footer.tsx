@@ -19,16 +19,16 @@ export function Footer() {
   return (
     <footer className="border-t bg-white text-slate-900">
       <Container>
-        <div className="flex flex-col items-center justify-between gap-12 py-16 lg:flex-row">
+        <div className="flex flex-col items-start justify-between gap-12 py-16 lg:flex-row lg:items-start">
           {/* Left Side: Contact Info */}
-          <div className="flex flex-col gap-6 text-left">
+          <div className="flex flex-col gap-6 text-left w-full lg:w-1/3">
             <h3 className="text-xl font-bold text-slate-900">Kontakt</h3>
-            <div className="space-y-4 text-[14px]">
+            <div className="space-y-4">
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-[#4A90A4] shrink-0 mt-0.5" />
-                <div className="text-base text-slate-600 leading-snug">
-                  <p className="text-[14px]">{clinicAddress.street}</p>
-                  <p className="text-[14px]">{clinicAddress.city}</p>
+                <div className="text-[14px] text-slate-600 leading-snug">
+                  <p>{clinicAddress.street}</p>
+                  <p>{clinicAddress.city}</p>
                 </div>
               </div>
               <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-[14px]">
@@ -43,7 +43,7 @@ export function Footer() {
           </div>
 
           {/* Middle: Logo */}
-          <div className="order-first lg:order-none">
+          <div className="flex justify-center w-full lg:w-1/3 order-first lg:order-none">
             <Link href="/" data-testid="link-footer-logo">
               <img
                 src={logoImg}
@@ -54,14 +54,15 @@ export function Footer() {
           </div>
 
           {/* Right Side: Hours & Emergency */}
-          <div className="flex flex-col gap-2 text-center text-sm lg:text-right">
-            <div className="space-y-1 text-muted-foreground">
+          <div className="flex flex-col gap-6 text-left w-full lg:w-1/3 lg:text-right">
+            <h3 className="text-xl font-bold text-slate-900 lg:invisible lg:h-0">Delovni čas</h3>
+            <div className="space-y-1 text-[14px] text-slate-600">
               <p>Ponedeljek-petek: 7:00-19:00</p>
               <p>Sobota: 8:00-12:00</p>
               <p>Nedelja: zaprto</p>
             </div>
-            <div className="mt-2 font-medium">
-              <p>Dežurni veterinar: <span className="text-primary">07 348 21 20</span></p>
+            <div className="mt-2 text-[14px] font-medium text-slate-900">
+              <p>Dežurni veterinar: <span className="text-primary font-bold">07 348 21 20</span></p>
             </div>
           </div>
         </div>
