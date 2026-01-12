@@ -14,7 +14,7 @@ export function HeroSection() {
           alt="Veterinarska postaja Trebnje"
           className="h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/40 dark:from-background/98 dark:via-background/90 dark:to-background/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/60 to-background/20 dark:from-background/90 dark:via-background/75 dark:to-background/40" />
       </div>
 
       <Container className="relative">
