@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE */
+/* LIGHT MODE - Veterina Trebnje Medical Palette */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
@@ -10,157 +10,144 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
   --background: 0 0% 100%;
-  --foreground: 210 8% 15%;
-  --border: 210 6% 92%;
-  --card: 0 0% 98%;
-  --card-foreground: 210 8% 15%;
-  --card-border: 210 4% 94%;
-  --sidebar: 210 6% 96%;
-  --sidebar-foreground: 210 8% 15%;
-  --sidebar-border: 210 6% 92%;
-  --sidebar-primary: 197 88% 42%;
-  --sidebar-primary-foreground: 0 0% 98%;
-  --sidebar-accent: 210 8% 90%;
-  --sidebar-accent-foreground: 210 8% 15%;
-  --sidebar-ring: 197 88% 42%;
-  --popover: 0 0% 96%;
-  --popover-foreground: 210 8% 15%;
-  --popover-border: 210 6% 92%;
-  --primary: 197 88% 42%;
-  --primary-foreground: 0 0% 98%;
-  --secondary: 210 8% 92%;
-  --secondary-foreground: 210 8% 15%;
-  --muted: 210 8% 94%;
-  --muted-foreground: 210 6% 35%;
-  --accent: 210 10% 93%;
-  --accent-foreground: 210 8% 15%;
+  --foreground: 198 15% 21%;
+  --border: 200 18% 88%;
+  --card: 200 18% 98%;
+  --card-foreground: 198 15% 21%;
+  --card-border: 200 18% 90%;
+  --sidebar: 200 18% 96%;
+  --sidebar-foreground: 198 15% 21%;
+  --sidebar-border: 200 18% 88%;
+  --sidebar-primary: 194 38% 47%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 200 18% 92%;
+  --sidebar-accent-foreground: 198 15% 21%;
+  --sidebar-ring: 194 38% 47%;
+  --popover: 200 18% 98%;
+  --popover-foreground: 198 15% 21%;
+  --popover-border: 200 18% 88%;
+  --primary: 194 38% 47%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 149 24% 64%;
+  --secondary-foreground: 198 15% 21%;
+  --muted: 200 18% 92%;
+  --muted-foreground: 198 15% 40%;
+  --accent: 200 18% 92%;
+  --accent-foreground: 198 15% 21%;
   --destructive: 0 72% 51%;
   --destructive-foreground: 0 0% 98%;
-  --input: 210 8% 75%;
-  --ring: 197 88% 42%;
-  --chart-1: 197 88% 35%;
-  --chart-2: 142 76% 36%;
-  --chart-3: 262 83% 58%;
-  --chart-4: 43 96% 56%;
-  --chart-5: 27 87% 67%;
-  --font-sans: Open Sans, sans-serif;
-  --font-serif: Georgia, serif;
+  --input: 200 18% 80%;
+  --ring: 194 38% 47%;
+  --chart-1: 194 38% 47%;
+  --chart-2: 149 24% 64%;
+  --chart-3: 198 15% 21%;
+  --chart-4: 200 18% 70%;
+  --chart-5: 149 24% 50%;
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Plus Jakarta Sans', sans-serif;
   --font-mono: Menlo, monospace;
   --radius: .5rem;
-  --shadow-2xs: 0px 2px 0px 0px hsl(210 8% 15% / 0.00);
-  --shadow-xs: 0px 2px 0px 0px hsl(210 8% 15% / 0.00);
-  --shadow-sm: 0px 2px 0px 0px hsl(210 8% 15% / 0.00), 0px 1px 2px -1px hsl(210 8% 15% / 0.00);
-  --shadow: 0px 2px 0px 0px hsl(210 8% 15% / 0.00), 0px 1px 2px -1px hsl(210 8% 15% / 0.00);
-  --shadow-md: 0px 2px 0px 0px hsl(210 8% 15% / 0.00), 0px 2px 4px -1px hsl(210 8% 15% / 0.00);
-  --shadow-lg: 0px 2px 0px 0px hsl(210 8% 15% / 0.00), 0px 4px 6px -1px hsl(210 8% 15% / 0.00);
-  --shadow-xl: 0px 2px 0px 0px hsl(210 8% 15% / 0.00), 0px 8px 10px -1px hsl(210 8% 15% / 0.00);
-  --shadow-2xl: 0px 2px 0px 0px hsl(210 8% 15% / 0.00);
+  --shadow-2xs: 0px 1px 2px 0px hsl(198 15% 21% / 0.04);
+  --shadow-xs: 0px 1px 3px 0px hsl(198 15% 21% / 0.06);
+  --shadow-sm: 0px 2px 4px 0px hsl(198 15% 21% / 0.06), 0px 1px 2px -1px hsl(198 15% 21% / 0.04);
+  --shadow: 0px 4px 6px -1px hsl(198 15% 21% / 0.08), 0px 2px 4px -2px hsl(198 15% 21% / 0.04);
+  --shadow-md: 0px 6px 10px -2px hsl(198 15% 21% / 0.08), 0px 3px 6px -3px hsl(198 15% 21% / 0.04);
+  --shadow-lg: 0px 10px 15px -3px hsl(198 15% 21% / 0.10), 0px 4px 6px -4px hsl(198 15% 21% / 0.04);
+  --shadow-xl: 0px 20px 25px -5px hsl(198 15% 21% / 0.10), 0px 8px 10px -6px hsl(198 15% 21% / 0.04);
+  --shadow-2xl: 0px 25px 50px -12px hsl(198 15% 21% / 0.25);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 
-/* Fallback for older browsers */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --sidebar-accent-border: hsl(var(--sidebar-accent));
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --primary-border: hsl(var(--primary));
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --secondary-border: hsl(var(--secondary));
   --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --muted-border: hsl(var(--muted));
   --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --accent-border: hsl(var(--accent));
   --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
+/* DARK MODE - Veterina Trebnje Medical Palette */
 .dark {
   --button-outline: rgba(255,255,255, .10);
   --badge-outline: rgba(255,255,255, .05);
   --opaque-button-border-intensity: 9;
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
-  --background: 210 6% 8%;
+  --background: 198 15% 8%;
   --foreground: 0 0% 95%;
-  --border: 210 6% 18%;
-  --card: 210 6% 10%;
+  --border: 198 15% 18%;
+  --card: 198 15% 10%;
   --card-foreground: 0 0% 95%;
-  --card-border: 210 6% 14%;
-  --sidebar: 210 6% 12%;
+  --card-border: 198 15% 14%;
+  --sidebar: 198 15% 12%;
   --sidebar-foreground: 0 0% 95%;
-  --sidebar-border: 210 6% 16%;
-  --sidebar-primary: 197 88% 42%;
-  --sidebar-primary-foreground: 0 0% 98%;
-  --sidebar-accent: 210 8% 16%;
+  --sidebar-border: 198 15% 16%;
+  --sidebar-primary: 194 38% 40%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 198 15% 16%;
   --sidebar-accent-foreground: 0 0% 95%;
-  --sidebar-ring: 197 88% 42%;
-  --popover: 210 6% 14%;
+  --sidebar-ring: 194 38% 40%;
+  --popover: 198 15% 14%;
   --popover-foreground: 0 0% 95%;
-  --popover-border: 210 6% 18%;
-  --primary: 197 88% 35%;
-  --primary-foreground: 0 0% 98%;
-  --secondary: 210 8% 18%;
-  --secondary-foreground: 0 0% 95%;
-  --muted: 210 8% 16%;
-  --muted-foreground: 210 6% 65%;
-  --accent: 210 10% 15%;
+  --popover-border: 198 15% 18%;
+  --primary: 194 38% 40%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 149 24% 50%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 198 15% 16%;
+  --muted-foreground: 198 15% 65%;
+  --accent: 198 15% 16%;
   --accent-foreground: 0 0% 95%;
   --destructive: 0 72% 45%;
   --destructive-foreground: 0 0% 98%;
-  --input: 210 8% 28%;
-  --ring: 197 88% 42%;
-  --chart-1: 197 88% 65%;
-  --chart-2: 142 76% 64%;
-  --chart-3: 262 83% 68%;
-  --chart-4: 43 96% 66%;
-  --chart-5: 27 87% 72%;
-  --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 95% / 0.00);
-  --shadow-xs: 0px 2px 0px 0px hsl(0 0% 95% / 0.00);
-  --shadow-sm: 0px 2px 0px 0px hsl(0 0% 95% / 0.00), 0px 1px 2px -1px hsl(0 0% 95% / 0.00);
-  --shadow: 0px 2px 0px 0px hsl(0 0% 95% / 0.00), 0px 1px 2px -1px hsl(0 0% 95% / 0.00);
-  --shadow-md: 0px 2px 0px 0px hsl(0 0% 95% / 0.00), 0px 2px 4px -1px hsl(0 0% 95% / 0.00);
-  --shadow-lg: 0px 2px 0px 0px hsl(0 0% 95% / 0.00), 0px 4px 6px -1px hsl(0 0% 95% / 0.00);
-  --shadow-xl: 0px 2px 0px 0px hsl(0 0% 95% / 0.00), 0px 8px 10px -1px hsl(0 0% 95% / 0.00);
-  --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 95% / 0.00);
+  --input: 198 15% 28%;
+  --ring: 194 38% 40%;
+  --chart-1: 194 38% 55%;
+  --chart-2: 149 24% 60%;
+  --chart-3: 0 0% 70%;
+  --chart-4: 200 18% 50%;
+  --chart-5: 149 24% 45%;
+  --shadow-2xs: 0px 1px 2px 0px hsl(0 0% 0% / 0.20);
+  --shadow-xs: 0px 1px 3px 0px hsl(0 0% 0% / 0.30);
+  --shadow-sm: 0px 2px 4px 0px hsl(0 0% 0% / 0.30), 0px 1px 2px -1px hsl(0 0% 0% / 0.20);
+  --shadow: 0px 4px 6px -1px hsl(0 0% 0% / 0.35), 0px 2px 4px -2px hsl(0 0% 0% / 0.20);
+  --shadow-md: 0px 6px 10px -2px hsl(0 0% 0% / 0.35), 0px 3px 6px -3px hsl(0 0% 0% / 0.20);
+  --shadow-lg: 0px 10px 15px -3px hsl(0 0% 0% / 0.40), 0px 4px 6px -4px hsl(0 0% 0% / 0.20);
+  --shadow-xl: 0px 20px 25px -5px hsl(0 0% 0% / 0.40), 0px 8px 10px -6px hsl(0 0% 0% / 0.20);
+  --shadow-2xl: 0px 25px 50px -12px hsl(0 0% 0% / 0.50);
 
-/* Fallback for older browsers */
   --sidebar-primary-border: hsl(var(--sidebar-primary));
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --sidebar-accent-border: hsl(var(--sidebar-accent));
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --primary-border: hsl(var(--primary));
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --secondary-border: hsl(var(--secondary));
   --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --muted-border: hsl(var(--muted));
   --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --accent-border: hsl(var(--accent));
   --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 
-  /* Fallback for older browsers */
   --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
