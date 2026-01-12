@@ -16,7 +16,6 @@ export function HeroSection() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/60 to-background/20 dark:from-background/90 dark:via-background/75 dark:to-background/40" />
       </div>
-
       <Container className="relative">
         <div className="flex min-h-[70vh] flex-col justify-center py-16 lg:max-w-2xl lg:py-24">
           <h1
@@ -30,10 +29,7 @@ export function HeroSection() {
           <p
             className="mt-6 text-lg leading-relaxed text-muted-foreground sm:text-xl"
             data-testid="text-hero-subtitle"
-          >
-            Strokovna veterinarska oskrba za vaše ljubljenčke in živino. 
-            Z vami skrbimo za zdravje vaših živali že od leta 1960.
-          </p>
+          >Strokovna veterinarska oskrba hišnih živali in živine. Skupaj z vami že od leta 1960.</p>
 
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
             <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`}>
