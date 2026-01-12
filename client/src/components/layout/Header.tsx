@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Container } from "./Container";
 import { emergencyContacts } from "@/data/hours";
-import logoImg from "@assets/logo.png";
+import logoImg from "@/assets/nov_logo.png";
 
 const navLinks = [
   { href: "/", label: "Domov" },

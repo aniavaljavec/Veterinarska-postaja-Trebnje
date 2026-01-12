@@ -2,7 +2,7 @@ import { Link } from "wouter";
 import { Phone, Mail, MapPin } from "lucide-react";
 import { Container } from "./Container";
 import { emergencyContacts, clinicAddress } from "@/data/hours";
-import logoImg from "@assets/logo.png";
+import logoImg from "@/assets/nov_logo.png";
 
 const navLinks = [
   { href: "/", label: "Domov" },
@@ -17,20 +17,20 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t bg-[#1a1a1a] text-white">
+    <footer className="border-t bg-white text-slate-900">
       <Container>
         <div className="flex flex-col items-center justify-between gap-12 py-16 lg:flex-row">
           {/* Left Side: Contact Info */}
           <div className="flex flex-col gap-4 text-center lg:text-left">
             <div className="space-y-1">
-              <p className="text-sm opacity-80">{clinicAddress.street} - {clinicAddress.city}</p>
+              <p className="text-sm text-muted-foreground">{clinicAddress.street} - {clinicAddress.city}</p>
               <div className="flex items-center justify-center gap-4 text-sm font-medium lg:justify-start">
-                <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-1 hover:text-primary transition-colors">
+                <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-1 hover:text-primary transition-colors text-primary">
                   <Phone className="h-4 w-4" />
                   {emergencyContacts.mainPhone}
                 </a>
                 <span className="opacity-30">|</span>
-                <a href={`mailto:${emergencyContacts.email}`} className="flex items-center gap-1 hover:text-primary transition-colors">
+                <a href={`mailto:${emergencyContacts.email}`} className="flex items-center gap-1 hover:text-primary transition-colors text-primary">
                   <Mail className="h-4 w-4" />
                   {emergencyContacts.email}
                 </a>
@@ -44,14 +44,14 @@ export function Footer() {
               <img
                 src={logoImg}
                 alt="Veterinarska Postaja Trebnje"
-                className="h-24 w-auto brightness-0 invert"
+                className="h-32 w-auto"
               />
             </Link>
           </div>
 
           {/* Right Side: Hours & Emergency */}
           <div className="flex flex-col gap-2 text-center text-sm lg:text-right">
-            <div className="space-y-1 opacity-80">
+            <div className="space-y-1 text-muted-foreground">
               <p>Ponedeljek-petek: 7:00-19:00</p>
               <p>Sobota: 8:00-12:00</p>
               <p>Nedelja: zaprto</p>
@@ -62,8 +62,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/10 py-6">
-          <p className="text-center text-xs opacity-40">
+        <div className="border-t py-6">
+          <p className="text-center text-xs text-muted-foreground">
             &copy; {currentYear} {clinicAddress.name}. Vse pravice pridržane.
           </p>
         </div>
