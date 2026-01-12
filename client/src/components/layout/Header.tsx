@@ -79,6 +79,7 @@ export function Header() {
                 <Button
                   variant={location === link.href ? "secondary" : "ghost"}
                   size="sm"
+                  className="uppercase tracking-wide"
                   data-testid={`link-nav-${link.label.toLowerCase().replace(/\s/g, "-")}`}
                 >
                   {link.label}
@@ -101,7 +102,7 @@ export function Header() {
                     <Link key={link.href} href={link.href}>
                       <Button
                         variant={location === link.href ? "secondary" : "ghost"}
-                        className="w-full justify-start"
+                        className="w-full justify-start uppercase tracking-wide"
                         onClick={() => setIsOpen(false)}
                         data-testid={`link-mobile-nav-${link.label.toLowerCase().replace(/\s/g, "-")}`}
                       >
