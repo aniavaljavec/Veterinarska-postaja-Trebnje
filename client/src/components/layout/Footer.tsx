@@ -35,7 +35,7 @@ export function Footer() {
                 <Phone className="h-5 w-5 text-[#4A90A4]" />
                 {emergencyContacts.mainPhone}
               </a>
-              <a href={`mailto:${emergencyContacts.email}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-base">
+              <a href={`mailto:${emergencyContacts.email}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-[14px]">
                 <Mail className="h-5 w-5 text-[#4A90A4]" />
                 {emergencyContacts.email}
               </a>
