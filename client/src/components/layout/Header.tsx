@@ -69,7 +69,7 @@ export function Header() {
             <img
               src={logoImg}
               alt="Veterinarska Postaja Trebnje"
-              className="h-10 w-auto brightness-0 dark:invert"
+              className="h-10 w-auto"
             />
           </Link>
 
