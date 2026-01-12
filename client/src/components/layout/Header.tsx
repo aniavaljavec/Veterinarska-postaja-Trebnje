@@ -22,7 +22,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="bg-primary text-primary-foreground">
+      <div className="bg-primary">
         <Container>
           <div className="flex items-center justify-center gap-2 py-2 text-sm font-medium sm:justify-end text-[#2E3A3F]">
             <Phone className="h-4 w-4" />
