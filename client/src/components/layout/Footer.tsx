@@ -28,7 +28,7 @@ export function Footer() {
                 <MapPin className="h-5 w-5 text-[#4A90A4] shrink-0 mt-0.5" />
                 <div className="text-base text-slate-600 leading-snug">
                   <p className="text-[14px]">{clinicAddress.street}</p>
-                  <p>{clinicAddress.city}</p>
+                  <p className="text-[14px]">{clinicAddress.city}</p>
                 </div>
               </div>
               <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-base">
