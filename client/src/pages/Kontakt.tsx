@@ -138,7 +138,7 @@ export default function Kontakt() {
               <Card className="overflow-hidden">
                 <div className="aspect-[4/3] w-full bg-muted">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2777.9046799999997!2d14.9952!3d45.9085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4765309e8aaaaaaa%3A0x0!2sObrtni%C5%A1ka%20ulica%2011%2C%208210%20Trebnje!5e0!3m2!1ssl!2ssi!4v1700000000000!5m2!1ssl!2ssi"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2777.923861234567!2d15.0123456!3d45.9123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4765309e8aaaaaaa%3A0x0!2sPekel%208%2C%208210%20Trebnje!5e0!3m2!1ssl!2ssi!4v1700000000000!5m2!1ssl!2ssi"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}

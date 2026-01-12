@@ -23,7 +23,7 @@ export const emergencyContacts = {
 
 export const clinicAddress = {
   name: "Veterinarska postaja Trebnje d.o.o.",
-  street: "Obrtniška ulica 11",
+  street: "Pekel 8",
   city: "8210 Trebnje",
   country: "Slovenija",
 };
