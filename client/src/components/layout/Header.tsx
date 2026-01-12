@@ -87,15 +87,6 @@ export function Header() {
             ))}
           </nav>
 
-          <div className="hidden items-center gap-3 lg:flex">
-            <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`}>
-              <Button variant="outline" size="sm" data-testid="button-call-main">
-                <Phone className="mr-2 h-4 w-4" />
-                {emergencyContacts.mainPhone}
-              </Button>
-            </a>
-          </div>
-
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild className="lg:hidden">
               <Button variant="ghost" size="icon" data-testid="button-mobile-menu">
