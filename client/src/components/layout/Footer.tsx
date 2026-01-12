@@ -31,7 +31,7 @@ export function Footer() {
                   <p className="text-[14px]">{clinicAddress.city}</p>
                 </div>
               </div>
-              <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-base">
+              <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-[14px]">
                 <Phone className="h-5 w-5 text-[#4A90A4]" />
                 {emergencyContacts.mainPhone}
               </a>
