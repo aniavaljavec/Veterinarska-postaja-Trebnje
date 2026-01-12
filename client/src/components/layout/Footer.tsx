@@ -21,20 +21,24 @@ export function Footer() {
       <Container>
         <div className="flex flex-col items-center justify-between gap-12 py-16 lg:flex-row">
           {/* Left Side: Contact Info */}
-          <div className="flex flex-col gap-4 text-center lg:text-left">
-            <div className="space-y-1">
-              <p className="text-sm text-muted-foreground">{clinicAddress.street} - {clinicAddress.city}</p>
-              <div className="flex items-center justify-center gap-4 text-sm font-medium lg:justify-start">
-                <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-1 hover:text-primary transition-colors text-primary">
-                  <Phone className="h-4 w-4" />
-                  {emergencyContacts.mainPhone}
-                </a>
-                <span className="opacity-30">|</span>
-                <a href={`mailto:${emergencyContacts.email}`} className="flex items-center gap-1 hover:text-primary transition-colors text-primary">
-                  <Mail className="h-4 w-4" />
-                  {emergencyContacts.email}
-                </a>
+          <div className="flex flex-col gap-6 text-left">
+            <h3 className="text-xl font-bold text-slate-900">Kontakt</h3>
+            <div className="space-y-4">
+              <div className="flex items-start gap-3">
+                <MapPin className="h-5 w-5 text-[#4A90A4] shrink-0 mt-0.5" />
+                <div className="text-base text-slate-600 leading-snug">
+                  <p>{clinicAddress.street}</p>
+                  <p>{clinicAddress.city}</p>
+                </div>
               </div>
+              <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-base">
+                <Phone className="h-5 w-5 text-[#4A90A4]" />
+                {emergencyContacts.mainPhone}
+              </a>
+              <a href={`mailto:${emergencyContacts.email}`} className="flex items-center gap-3 hover:text-primary transition-colors text-slate-600 text-base">
+                <Mail className="h-5 w-5 text-[#4A90A4]" />
+                {emergencyContacts.email}
+              </a>
             </div>
           </div>
 
