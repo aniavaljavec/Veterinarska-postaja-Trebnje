@@ -23,7 +23,7 @@ export function Footer() {
           {/* Left Side: Contact Info */}
           <div className="flex flex-col gap-6 text-left">
             <h3 className="text-xl font-bold text-slate-900">Kontakt</h3>
-            <div className="space-y-4">
+            <div className="space-y-4 text-[14px]">
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-[#4A90A4] shrink-0 mt-0.5" />
                 <div className="text-base text-slate-600 leading-snug">
