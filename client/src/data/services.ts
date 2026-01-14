@@ -1,51 +1,143 @@
+export interface FAQ {
+  question: string;
+  answer: string;
+}
+
 export interface Service {
   id: string;
   icon: string;
   title: string;
   description: string;
+  fullDescription: string;
+  reasons: string[];
+  faqs: FAQ[];
 }
 
 export const services: Service[] = [
   {
-    id: "ambulanta",
-    icon: "PawPrint",
-    title: "Ambulanta za male živali",
-    description:
-      "Pregledi, cepljenja, diagnostika in zdravljenje za pse, mačke in druge male živali. Nudimo strokovno oskrbo v sodobno opremljeni ambulanti.",
-  },
-  {
-    id: "teren",
-    icon: "Truck",
-    title: "Terenske storitve",
-    description:
-      "Veterinarske storitve na vašem domu ali kmetiji. Oskrba goveda, konj, prašičev, drobnice in drugih rejnih živali.",
+    id: "splosna-medicina",
+    icon: "HeartPulse",
+    title: "Splošna veterinarska medicina in preventiva",
+    description: "Osnova za ohranjanje zdravja vašega ljubljenčka skozi vsa življenjska obdobja.",
+    fullDescription: "Splošna in preventivna medicina predstavlja temelj našega veterinarskega dela. Zajema vso oskrbo, katere cilj je ohranjanje dobrega zdravja vašega ljubljenčka ter zgodnje odkrivanje morebitnih bolezni. Med splošnim veterinarskim pregledom veterinar oceni splošno zdravstveno stanje živali, opravi temeljit klinični pregled ter vam svetuje glede oskrbe, prilagojene starosti, načinu življenja in posebnim potrebam vašega ljubljenčka.",
+    reasons: [
+      "Letni preventivni pregled",
+      "Spremembe v vedenju",
+      "Prebavne težave",
+      "Dihalne težave",
+      "Kožne težave",
+      "Šepanje ali bolečine v sklepih",
+      "Spremljanje starejših živali",
+      "Svetovanje glede prehrane in vzgoje"
+    ],
+    faqs: [
+      {
+        question: "Kaj je splošna veterinarska medicina in preventiva?",
+        answer: "Splošna medicina predstavlja osnovo veterinarske oskrbe. Zajema klinične preglede, diagnosticiranje pogostih obolenj, preventivo ter spremljanje vašega ljubljenčka skozi vsa življenjska obdobja. Preventivna medicina pa je usmerjena v preprečevanje nastanka bolezni s cepljenjem, odstranjevanjem parazitiov, ustrezno prehrano in zgodnjim odkrivanjem zdravstvenih težav."
+      },
+      {
+        question: "Kolikokrat moram svojega ljubljenčka pripeljati na osnovni ali preventivni pregled k veterinarju?",
+        answer: "Priporočljivo je, da svojega ljubljenčka pripeljete na preventivni zdravstveni pregled vsaj enkrat letno, tudi če se zdi popolnoma zdrav. Obisk veterinarja je priporočljiv tudi takoj, ko opazite nenavadne znake, kot so spremembe v vedenju, izguba apetita, bruhanje, kašelj, šepanje, srbenje in podobno."
+      },
+      {
+        question: "Kaj spada pod splošni klinični pregled?",
+        answer: "Med pregledom veterinar opravi celovit klinični pregled (teža, telesna temperatura, avskultacija, palpacija, pregled oči, ušes, zob, kože itd.). Po potrebi lahko predlaga posodobitev cepljenj, zaščito proti parazitom ter svetovanje glede prehrane."
+      },
+      {
+        question: "Zakaj je preventiva pomembna?",
+        answer: "Preventiva pomaga zaščititi vašega ljubljenčka pred številnimi nalezljivimi in parazitskimi boleznimi. Omogoča zgodnje odkrivanje obolenj, še preden se poslabšajo, kar podaljšuje življenjsko dobo vaše živali."
+      }
+    ]
   },
   {
     id: "kirurgija",
     icon: "Scissors",
-    title: "Kirurgija",
-    description:
-      "Operativni posegi in kirurške storitve. Sterilizacije, kastracije, odstranjevanje tumorjev in drugi kirurški posegi.",
+    title: "Veterinarska kirurgija",
+    description: "Strokovni kirurški posegi za zdravljenje obolenj in lajšanje bolečin.",
+    fullDescription: "Veterinarska kirurgija je ključna veja veterinarske medicine, ki omogoča zdravljenje številnih obolenj, odpravljanje nepravilnosti ter lajšanje bolečin pri hišnih ljubljenčkih. Zajema tako načrtovane posege (kot je sterilizacija oziroma kastracija) kot tudi kurativne, rekonstruktivne in nujne kirurške posege.",
+    reasons: [
+      "Elektivni posegi (sterilizacija/kastracija)",
+      "Operacije mehkega tkiva",
+      "Stomatološki posegi",
+      "Nujni kirurški posegi"
+    ],
+    faqs: [
+      {
+        question: "Kaj je veterinarska kirurgija?",
+        answer: "Veterinarska kirurgija obsega vse posege, ki se izvajajo v anesteziji za zdravljenje zdravstvenih, travmatskih ali prirojenih obolenj. Lahko je preventivna, kurativna ali diagnostična."
+      }
+    ]
   },
   {
-    id: "preventiva",
-    icon: "Shield",
-    title: "Preventiva",
-    description:
-      "Cepljenje, razparazitenje in preventivni pregledi. Poskrbimo za dolgotrajno zdravje vaših živali s preventivnimi ukrepi.",
+    id: "laboratorij",
+    icon: "Microscope",
+    title: "Laboratorijske preiskave",
+    description: "Hitra in natančna diagnostika s pomočjo sodobne laboratorijske opreme.",
+    fullDescription: "V naši veterinarski ambulanti nudimo celovite in sodobno opremljene laboratorijske storitve, zasnovane za hitro, zanesljivo in natančno diagnostiko. S pomočjo napredne opreme lahko številne preiskave opravimo neposredno na lokaciji.",
+    reasons: [
+      "Hitra diagnoza za učinkovito obravnavo",
+      "Takojšnje ukrepanje v nujnih stanjih",
+      "Spremljanje kroničnih bolezni"
+    ],
+    faqs: [
+      {
+        question: "Kakšne laboratorijske preiskave delamo na naši kliniki?",
+        answer: "Večino rutinskih preiskav opravimo neposredno v ambulanti: hematološke preiskave, biokemijo krvi, analize urina, preiskave blata, presejalne teste ter citološke preiskave."
+      }
+    ]
   },
   {
     id: "diagnostika",
-    icon: "Microscope",
-    title: "Diagnostika",
-    description:
-      "Laboratorijske preiskave, RTG in UZ diagnostika. Sodobna diagnostična oprema za natančno odkrivanje bolezni.",
+    icon: "Camera",
+    title: "Slikovna diagnostika",
+    description: "Natančen vpogled v notranjost telesa z RTG in ultrazvočnimi preiskavami.",
+    fullDescription: "Slikovna diagnostika v naši ambulanti vključuje rentgensko (RTG) in ultrazvočno (UZ) diagnostiko, ki sta ključni za postavitev natančne diagnoze pri številnih obolenjih.",
+    reasons: [
+      "Diagnosticiranje bolezni notranjih organov",
+      "Pregled skeleta in sklepov",
+      "Spremljanje brejosti"
+    ],
+    faqs: [
+      {
+        question: "Kaj je slikovna diagnostika?",
+        answer: "Slikovna diagnostika vključuje preiskave z rentgenom (RTG) in ultrazvokom (UZ), ki nam omogočajo vizualni vpogled v stanje notranjih organov in kosti."
+      }
+    ]
   },
   {
-    id: "lekarna",
-    icon: "Pill",
-    title: "Veterinarska lekarna",
-    description:
-      "Veterinarska lekarna z zdravili in pripravki za živali. Strokovno svetovanje pri izbiri ustreznih preparatov.",
+    id: "hospitalizacija",
+    icon: "Bed",
+    title: "Hospitalizacija",
+    description: "Strokovna oskrba in stalni nadzor za živali, ki potrebujejo bolnišnično zdravljenje.",
+    fullDescription: "Za živali, ki potrebujejo intenzivno nego, stalni nadzor ali okrevajo po zahtevnih posegih, nudimo možnost hospitalizacije. Vaši ljubljenčki ostanejo v naši skrbni oskrbi pod budnim očesom strokovnega osebja.",
+    reasons: [
+      "Pooperativno okrevanje",
+      "Intenzivna terapija",
+      "Stalni veterinarski nadzor"
+    ],
+    faqs: [
+      {
+        question: "Kaj je hospitalizacija?",
+        answer: "Hospitalizacija je stacionarna oskrba živali na kliniki, kjer žival prejme potrebno terapijo in je pod stalnim strokovnim nadzorom."
+      }
+    ]
   },
+  {
+    id: "urgenca",
+    icon: "AlertCircle",
+    title: "Urgenca",
+    description: "Nujna veterinarska pomoč, ko šteje vsaka sekunda.",
+    fullDescription: "Kadar vaša žival potrebuje nujno pomoč zaradi poškodbe ali nenadnega poslabšanja zdravja, smo tu, da ukrepamo hitro in strokovno.",
+    reasons: [
+      "Nujna stanja",
+      "Poškodbe in zastrupitve",
+      "Nenadna težka obolenja"
+    ],
+    faqs: [
+      {
+        question: "Kaj je urgenca?",
+        answer: "Urgenca je nujna medicinska pomoč za živali v kritičnih stanjih, ki zahtevajo takojšnjo obravnavo."
+      }
+    ]
+  }
 ];
