@@ -45,7 +45,7 @@ export const services: Service[] = [
       },
       {
         question: "Zakaj je preventiva pomembna?",
-        answer: "Preventiva pomaga zaščititi vašega ljubljenčka pred številnimi nalezljivimi in parazitskimi boleznimi. Omogoča zgodnje odkrivanje obolenj, še preden se poslabšajo, kar podaljšuje življenjsko dobo vaše živali."
+        answer: "Preventiva pomaga zaščititi vašega ljubljenčka pred številnimi nalezljivimi in parazitarnimi boleznimi. Omogoča zgodnje odkrivanje obolenj, še preden se poslabšajo, kar podaljšuje življenjsko dobo vaše živali."
       }
     ]
   },
