@@ -124,7 +124,15 @@ export const services: Service[] = [
     faqs: [
       {
         question: "Kaj je slikovna diagnostika?",
-        answer: "Slikovna diagnostika vključuje preiskave z rentgenom (RTG) in ultrazvokom (UZ), ki nam omogočajo vizualni vpogled v stanje notranjih organov in kosti."
+        answer: "Slikovna diagnostika vključuje različne tehnike, ki omogočajo pregled notranjosti živali brez kirurškega posega. Pomoč pri tem omogoča natančno diagnozo številnih bolezni. Najpogostejši preiskovalni postopki so rentgen, ultrazvok, CT in včasih MRI. V naši veterinarski ambulanti CT in MRI preiskav ne izvajamo."
+      },
+      {
+        question: "Kdaj se pri živalih uporablja slikovna diagnostika?",
+        answer: "Slikanje pomaga veterinarju postaviti natančno diagnozo in izbrati najboljši način zdravljenja. Uporablja se v različnih situacijah: nepojasnjena bolečina, šepanje, zlom ali poškodba, motnje prebavil, dihal ali sečil, sum na tumor ali tvorbo, spremljanje nosečnosti (ultrazvok) ter predoperativna ocena ali iskanje tujkov."
+      },
+      {
+        question: "Kako poteka slikanje pri živalih?",
+        answer: "Potek preiskave je odvisen od uporabljene tehnike: Rentgensko slikanje je hitro in pogosto ne zahteva anestezije, razen če mora žival popolnoma mirovati. Ultrazvok se izvaja s sondo, ki se položi na trebuh ali prsni koš in je običajno dobro prenašan. CT / MRI zahtevata splošno anestezijo, saj mora žival med preiskavo popolnoma mirovati."
       }
     ]
   },
