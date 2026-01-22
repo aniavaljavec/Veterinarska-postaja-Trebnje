@@ -93,7 +93,7 @@ export const services: Service[] = [
     ],
     faqs: [
       {
-        question: "Kakšne laboratorijske preiskave delamo na naši kliniki?",
+        question: "Katere laboratorijske preiskave opravljamo na naši kliniki?",
         answer: "Večino rutinskih preiskav opravimo neposredno v ambulanti: hematološke preiskave, biokemijo krvi, analize urina, preiskave blata, presejalne teste ter citološke preiskave."
       }
     ]

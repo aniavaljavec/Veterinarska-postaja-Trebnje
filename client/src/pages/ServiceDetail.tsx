@@ -43,9 +43,9 @@ export default function ServiceDetail() {
                   </Button>
                 </Link>
                 <h2 className="mb-6 text-3xl font-serif font-bold text-primary">O storitvi</h2>
-                <p className="text-lg leading-relaxed text-muted-foreground">
+                <div className="text-lg leading-relaxed text-muted-foreground whitespace-pre-line">
                   {service.fullDescription}
-                </p>
+                </div>
               </div>
 
               <div>
