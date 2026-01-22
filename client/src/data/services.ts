@@ -115,11 +115,13 @@ export const services: Service[] = [
     icon: "Camera",
     title: "Slikovna diagnostika",
     description: "Natančen vpogled v notranjost telesa z RTG in ultrazvočnimi preiskavami.",
-    fullDescription: "Slikovna diagnostika v naši ambulanti vključuje rentgensko (RTG) in ultrazvočno (UZ) diagnostiko, ki sta ključni za postavitev natančne diagnoze pri številnih obolenjih.",
+    fullDescription: "Slikovna diagnostika v naši ambulanti vključuje rentgensko (RTG) in ultrazvočno (UZ) diagnostiko, ki sta ključni za postavitev natančne diagnoze pri številnih obolenjih.\n\nVse preiskave izvajajo usposobljeni veterinarji v pogojih, ki zagotavljajo optimalno udobje in varnost vašega ljubljenčka.",
     reasons: [
-      "Diagnosticiranje bolezni notranjih organov",
-      "Pregled skeleta in sklepov",
-      "Spremljanje brejosti"
+      "Odkrivanje tumorjev, okužb ali vnetij",
+      "Potrditev suma na določeno obolenje",
+      "Vodenje kirurškega posega ali punkcije",
+      "Spremljanje poteka zdravljenja",
+      "Hitro ukrepanje v nujnih primerih"
     ],
     faqs: [
       {
