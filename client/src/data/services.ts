@@ -95,6 +95,18 @@ export const services: Service[] = [
       {
         question: "Katere laboratorijske preiskave opravljamo na naši kliniki?",
         answer: "Večino rutinskih preiskav opravimo neposredno v ambulanti: hematološke preiskave, biokemijo krvi, analize urina, preiskave blata, presejalne teste ter citološke preiskave."
+      },
+      {
+        question: "Kako hitro so na voljo rezultati preiskav?",
+        answer: "Za večino preiskav, ki jih opravimo neposredno v ambulanti, so rezultati na voljo v roku ene ure. To omogoča hitro obravnavo, še posebej v nujnih primerih. Pri preiskavah, ki jih pošiljamo v zunanje laboratorije, je čas obdelave od 1 do 5 delovnih dni, odvisno od vrste analize (za nekatere mikrobiološke preiskave lahko rezultate izvemo šele v par tednih)."
+      },
+      {
+        question: "Ali mora biti žival tešča pred odvzemom krvi ali pred drugimi preiskavami?",
+        answer: "Da, v večini primerov je priporočljivo, da je vaš ljubljenček pred odvzemom krvi tešč približno 8 do 12 ur. To omogoča bolj zanesljive rezultate, zlasti pri biokemičnih preiskavah (kot so merjenje krvnega sladkorja, maščob v krvi ali delovanja jeter). V tem času je pitje vode dovoljeno. Če je vaš ljubljenček mlad, starejši ali bolan, se posvetujte z veterinarsko ekipo, saj je v nekaterih primerih potrebno post prilagoditi ali pa je celo odsvetovan."
+      },
+      {
+        question: "Ali so preiskave za mojega ljubljenčka tvegane ali boleče?",
+        answer: "Večina odvzemov vzorcev (kri, urin, blato) je minimalno invazivnih in praviloma ne povzročajo večjih bolečin. Naši veterinarji in veterinarski tehniki uporabljajo nežne in ustrezne postopke, s katerimi zmanjšamo stres in nelagodje vašega ljubljenčka."
       }
     ]
   },
