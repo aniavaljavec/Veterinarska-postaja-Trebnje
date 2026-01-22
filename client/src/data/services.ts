@@ -65,6 +65,18 @@ export const services: Service[] = [
       {
         question: "Kaj je veterinarska kirurgija?",
         answer: "Veterinarska kirurgija obsega vse posege, ki se izvajajo v anesteziji za zdravljenje zdravstvenih, travmatskih ali prirojenih obolenj. Lahko je preventivna, kurativna ali diagnostična."
+      },
+      {
+        question: "V katerih primerih se odločim za kirurški poseg?",
+        answer: "Kirurški poseg je lahko priporočljiv v več primerih: Načrtovani posegi (sterilizacija, kastracija), kurativni posegi (odstranjevanje tumorjev, oskrba zlomov, zasuk želodca), nujni posegi (globoke rane, zapora črevesja, carski rez) in diagnostični posegi (odvzem vzorcev, biopsije). Veterinar vam bo pred vsakim posegom vedno pojasnil indikacije, morebitna tveganja in razpoložljive alternativne možnosti zdravljenja."
+      },
+      {
+        question: "Kako poteka kirurški poseg?",
+        answer: "Pred operacijo se opravi predanestezijski pregled, s katerim ocenimo splošno zdravstveno stanje vašega ljubljenčka. Poseg poteka v sterilnih pogojih in v ustrezni anesteziji, ki je ves čas skrbno nadzorovana. Po operaciji je žival nameščena v nadzorovanem prostoru za okrevanje, kjer po potrebi zagotovimo pooperativno oskrbo (lajšanje bolečin, antibiotike, zaščitni ovratnik, povoje ipd.)."
+      },
+      {
+        question: "Kako pripravim svojega ljubljenčka na operacijo in kako ga spremljati po posegu?",
+        answer: "Pred operacijo je običajno potrebno obdobje posta (približno 12 ur). Po operaciji je pomembno spremljati celjenje kirurške rane, splošno stanje (apetit, vedenje, znake bolečine) in dosledno upoštevanje predpisanega zdravljenja. Kontrolni pregled je pogosto načrtovan nekaj dni po operaciji. Če opazite kakršnekoli nepravilnosti, se nemudoma obrnite na veterinarsko ambulanto."
       }
     ]
   },
