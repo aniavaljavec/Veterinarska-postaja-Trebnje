@@ -85,7 +85,7 @@ export const services: Service[] = [
     icon: "Microscope",
     title: "Laboratorijske preiskave",
     description: "Hitra in natančna diagnostika s pomočjo sodobne laboratorijske opreme.",
-    fullDescription: "V naši veterinarski ambulanti nudimo celovite in sodobno opremljene laboratorijske storitve, zasnovane za hitro, zanesljivo in natančno diagnostiko. S pomočjo napredne opreme lahko številne preiskave opravimo neposredno na lokaciji.",
+    fullDescription: "V naši veterinarski ambulanti nudimo različne laboratorijske storitve, zasnovane za hitro, zanesljivo in natančno diagnostiko. S pomočjo napredne opreme lahko številne preiskave opravimo neposredno na lokaciji.\n\nNaše laboratorijske storitve vključujejo:\n- Krvne preiskave (hematologija in biokemija)\n- Analize urina in blata\n- Presejalne teste za nalezljive bolezni\n- Citološke preiskave (analiza celic)\n- Dermatološke preiskave (kožni ostružki, brisi ipd.)",
     reasons: [
       "Hitra diagnoza za učinkovito obravnavo",
       "Takojšnje ukrepanje v nujnih stanjih",
