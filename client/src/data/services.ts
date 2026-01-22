@@ -115,7 +115,7 @@ export const services: Service[] = [
     icon: "Camera",
     title: "Slikovna diagnostika",
     description: "Natančen vpogled v notranjost telesa z RTG in ultrazvočnimi preiskavami.",
-    fullDescription: "Slikovna diagnostika v naši ambulanti vključuje rentgensko (RTG) in ultrazvočno (UZ) diagnostiko, ki sta ključni za postavitev natančne diagnoze pri številnih obolenjih.\n\nVse preiskave izvajajo usposobljeni veterinarji v pogojih, ki zagotavljajo optimalno udobje in varnost vašega ljubljenčka.",
+    fullDescription: "Veterinarska slikovna diagnostika je ključna veja veterinarske medicine, ki nam omogoča vpogled v notranjost telesa živali brez kirurškega posega ter s tem postavitev natančne diagnoze. S pomočjo sodobnih in neinvazivnih tehnik lahko opazujemo organe, kosti, mehka tkiva ter morebitne nepravilnosti, ki jih s kliničnim pregledom ni mogoče zaznati.\n\nNa veterinarski postaji Trebnje uporabljamo slikovno diagnostiko (rentgensko slikanje in ultrazvok) za podporo diagnostiki, spremljanje zdravljenja in načrtovanje kirurških posegov. Poleg tega sodelujemo s specialisti, da lahko zagotovimo visokokakovostne slikovne preiskave.",
     reasons: [
       "Odkrivanje tumorjev, okužb ali vnetij",
       "Potrditev suma na določeno obolenje",
@@ -161,11 +161,17 @@ export const services: Service[] = [
     icon: "AlertCircle",
     title: "Urgenca",
     description: "Nujna veterinarska pomoč, ko šteje vsaka sekunda.",
-    fullDescription: "Kadar vaša žival potrebuje nujno pomoč zaradi poškodbe ali nenadnega poslabšanja zdravja, smo tu, da ukrepamo hitro in strokovno.",
+    fullDescription: "Na veterinarski postaji Trebnje smo organizirani za hitro in učinkovito obravnavo nujnih veterinarskih primerov, pri čemer zagotovimo takojšen odziv na kritične situacije, ki ogrožajo zdravje ali življenje vaše živali. Med delovnim časom naša klinika nujne primere obravnava brez odlašanja.\nIzven delovnega časa smo na voljo na urgentni številki: 07 348 21 20.\n\nZagotavljamo:\n- Hitro in prednostno obravnavo kritičnih primerov\n- Takojšnjo oskrbo: stabilizacijo, urgentne preiskave, infuzije, kisikovo terapijo …\n- Jasno komunikacijo z lastniki o opravljenih posegih in naslednjih korakih",
     reasons: [
-      "Nujna stanja",
-      "Poškodbe in zastrupitve",
-      "Nenadna težka obolenja"
+      "Težave z dihanjem, dihalna stiska",
+      "Poškodbe (udarci, padci, ugrizi, zlomi)",
+      "Huda krvavitev",
+      "Nenadna paraliza, epileptični napadi",
+      "Močno in ponavljajoče bruhanje ali driska",
+      "Zaužitje strupenih snovi ali tujkov",
+      "Zasuk želodca (življenjsko nevarna situacija)",
+      "Težek ali podaljšan porod",
+      "Žival, ki je apatična, omamljena ali brez zavesti"
     ],
     faqs: [
       {
