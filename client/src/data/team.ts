@@ -9,6 +9,7 @@ export interface TeamMember {
   title: string;
   specialty: "terenski" | "mešana praksa" | "mala praksa" | "tehnik";
   imageUrl?: string;
+  phone?: string;
   isDirector?: boolean;
 }
 
@@ -19,6 +20,7 @@ export const teamMembers: TeamMember[] = [
     title: "dr. vet. med., terenski veterinar, direktor",
     specialty: "terenski",
     imageUrl: dionizijImg,
+    phone: "041 606 903",
     isDirector: true,
   },
   {
@@ -27,6 +29,7 @@ export const teamMembers: TeamMember[] = [
     title: "dr. vet. med., terenski veterinar",
     specialty: "terenski",
     imageUrl: damjanImg,
+    phone: "041 310 307",
   },
   {
     id: "3",
@@ -34,24 +37,28 @@ export const teamMembers: TeamMember[] = [
     title: "dr. vet. med., mešana praksa",
     specialty: "mešana praksa",
     imageUrl: tinaImg,
+    phone: "031 380 257",
   },
   {
     id: "4",
     name: "Mihaela Štokovnik",
     title: "dr. vet. med., mešana praksa",
     specialty: "mešana praksa",
+    phone: "070 810 083",
   },
   {
     id: "5",
     name: "Tomaž Lončar",
     title: "dr. vet. med., mala praksa",
     specialty: "mala praksa",
+    phone: "07 348 21 22",
   },
   {
     id: "6",
     name: "Lara Zavrnik",
     title: "dr. vet. med., mala praksa",
     specialty: "mala praksa",
+    phone: "07 348 21 22",
   },
   {
     id: "7",
@@ -59,12 +66,21 @@ export const teamMembers: TeamMember[] = [
     title: "dr. vet. med., mala praksa",
     specialty: "mala praksa",
     imageUrl: maruskaImg,
+    phone: "040 197 304",
   },
   {
     id: "8",
-    name: "Vesna",
+    name: "Miha Kališek",
     title: "vet. tehnik",
     specialty: "tehnik",
+    phone: "041 619 574",
+  },
+  {
+    id: "9",
+    name: "Vesna Mandelj",
+    title: "vet. tehnik",
+    specialty: "tehnik",
+    phone: "07 348 21 22",
   },
 ];
 

@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
+import { Phone } from "lucide-react";
 import type { TeamMember } from "@/data/team";
 
 interface TeamMemberCardProps {
@@ -68,6 +69,17 @@ export function TeamMemberCard({ member }: TeamMemberCardProps) {
         >
           {member.title}
         </p>
+
+        {member.phone && (
+          <a
+            href={`tel:${member.phone.replace(/\s/g, "")}`}
+            className="mt-3 flex items-center gap-2 text-sm font-medium text-primary hover:underline"
+            data-testid={`link-member-phone-${member.id}`}
+          >
+            <Phone className="h-4 w-4" />
+            {member.phone}
+          </a>
+        )}
 
         <Badge variant="outline" className="mt-3">
           {getSpecialtyLabel(member.specialty)}
