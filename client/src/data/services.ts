@@ -175,8 +175,20 @@ export const services: Service[] = [
     ],
     faqs: [
       {
-        question: "Kaj je urgenca?",
-        answer: "Urgenca je nujna medicinska pomoč za živali v kritičnih stanjih, ki zahtevajo takojšnjo obravnavo."
+        question: "Kaj je veterinarska urgenca?",
+        answer: "Veterinarska urgentna situacija nastane, ko je življenje vašega ljubljenčka ogroženo ali ko se pojavi resen simptom, ki zahteva takojšnjo oskrbo. To lahko vključuje: nesrečo, padec, ugriz, težave z dihanjem, hudo krvavitev, nenadno paralizo, ponavljajoče bruhanje ali driska, težave z uriniranjem ter nenadno nenavadno vedenje (apatičnost, napadi ipd.)."
+      },
+      {
+        question: "Kako naj ukrepam v primeru nujne situacije?",
+        answer: "Takoj pokličite našo dežurno službo na 07 348 21 20. Svetovali vam bomo, ali je potrebna takojšnja oskrba, in vam povedali prve korake, ki jih morate storiti. Nikoli ne dajajte ljubljenčku zdravil za ljudi brez veterinarskega nasveta, saj so nekatera lahko strupena."
+      },
+      {
+        question: "Ali je nujna služba na voljo 24/7?",
+        answer: "Da, naša veterinarska nujna služba je na voljo 24 ur na dan, 7 dni v tednu."
+      },
+      {
+        question: "Kako izgleda urgentni pregled?",
+        answer: "Ekipa hitro oceni stanje vašega ljubljenčka (triažna ocena), nato sledi ustrezna oskrba: zdravljenje, dodatne preiskave in po potrebi hospitalizacija. O vsem vas sproti obveščamo, vključno z opravljenimi posegi in morebitnimi stroški."
       }
     ]
   }
