@@ -59,9 +59,7 @@ export function HeroSection() {
               <span>let izkušenj</span>
             </div>
             <div className="flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-secondary/30 font-serif text-lg font-bold text-secondary-foreground">
-                8
-              </div>
+              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-secondary/30 font-serif text-lg font-bold text-secondary-foreground">9</div>
               <span>strokovnjakov</span>
             </div>
           </div>
