@@ -15,12 +15,15 @@ const clinicImages = [
   { src: operacijska3Img, alt: "Operacijska soba" },
 ];
 
+import teamBg from "@/assets/team-bg.jpg";
+
 export default function Osebje() {
   return (
     <>
       <PageHeader
         title="Naša ekipa"
         subtitle="Spoznajte ekipo izkušenih veterinarjev in strokovnjakov, ki skrbijo za zdravje vaših živali."
+        backgroundImage={teamBg}
       />
 
       <section className="py-16">
