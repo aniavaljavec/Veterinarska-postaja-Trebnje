@@ -86,8 +86,22 @@ export default function Novice() {
                         />
                       </div>
                     )}
-                    <div className="prose prose-slate max-w-none text-slate-700 leading-relaxed whitespace-pre-wrap font-sans text-lg">
-                      {article.content}
+                    <div className="mt-6 prose prose-slate max-w-none text-slate-700 leading-relaxed whitespace-pre-wrap font-sans text-lg prose-h3:text-black prose-h3:font-bold prose-h3:text-xl">
+                      {article.content.split('\n').map((line, i) => {
+                        const subtitles = [
+                          "Rok in prijava na cepljenje",
+                          "Kaj je bolezen modrikastega jezika?",
+                          "Dovzetne živali",
+                          "Klinični znaki bolezni",
+                          "Zdravljenje in ukrepi",
+                          "O cepljenju",
+                          "Kaj lahko storite?"
+                        ];
+                        if (subtitles.includes(line.trim())) {
+                          return <h3 key={i} className="mt-8 mb-4 text-black font-bold text-xl">{line}</h3>;
+                        }
+                        return line;
+                      })}
                     </div>
                   </div>
                 </div>
