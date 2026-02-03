@@ -39,29 +39,6 @@ export default function DelovniCas() {
             </div>
 
             <div className="space-y-6">
-              <Card className="border-primary/20 bg-primary/5">
-                <CardHeader>
-                  <CardTitle className="flex items-center gap-2 font-serif">
-                    <Phone className="h-5 w-5 text-primary" />
-                    Dežurni veterinar
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="mb-4 text-muted-foreground">
-                    V nujnih primerih nas lahko pokličete tudi izven delovnega
-                    časa. Na voljo smo 24 ur na dan, 7 dni v tednu.
-                  </p>
-                  <a
-                    href={`tel:${emergencyContacts.emergencyPhone.replace(/\s/g, "")}`}
-                  >
-                    <Button size="lg" className="w-full" data-testid="button-emergency-call">
-                      <Phone className="mr-2 h-5 w-5" />
-                      {emergencyContacts.emergencyPhone}
-                    </Button>
-                  </a>
-                </CardContent>
-              </Card>
-
               <Card>
                 <CardHeader>
                   <CardTitle className="font-serif">Telefonska številka</CardTitle>
@@ -80,6 +57,29 @@ export default function DelovniCas() {
                     >
                       <Phone className="mr-2 h-5 w-5" />
                       {emergencyContacts.mainPhone}
+                    </Button>
+                  </a>
+                </CardContent>
+              </Card>
+
+              <Card className="border-primary/20 bg-primary/5">
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2 font-serif">
+                    <Phone className="h-5 w-5 text-primary" />
+                    Dežurni veterinar
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="mb-4 text-muted-foreground">
+                    V nujnih primerih nas lahko pokličete tudi izven delovnega
+                    časa. Na voljo smo 24 ur na dan, 7 dni v tednu.
+                  </p>
+                  <a
+                    href={`tel:${emergencyContacts.emergencyPhone.replace(/\s/g, "")}`}
+                  >
+                    <Button size="lg" className="w-full" data-testid="button-emergency-call">
+                      <Phone className="mr-2 h-5 w-5" />
+                      {emergencyContacts.emergencyPhone}
                     </Button>
                   </a>
                 </CardContent>
