@@ -30,14 +30,6 @@ export class MemStorage implements IStorage {
         publishedAt: new Date().toISOString(),
         isPublished: true,
       },
-      {
-        id: "2",
-        title: "Spremenjen delovni čas v času praznikov",
-        excerpt: "Obveščamo vas o spremenjenem delovnem času v času božično-novoletnih praznikov. Dežurni veterinar je na voljo 24 ur na dan.",
-        content: "V času božično-novoletnih praznikov bo naša ambulanta delovala po spremenjenem urniku. Dežurni veterinar je na voljo 24 ur na dan za nujne primere. Za več informacij nas pokličite na telefonsko številko 041 627 728.",
-        publishedAt: new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString(),
-        isPublished: true,
-      },
     ];
 
     sampleNews.forEach((article) => {
