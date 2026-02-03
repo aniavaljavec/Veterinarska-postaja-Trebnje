@@ -1,10 +1,19 @@
 import { useQuery } from "@tanstack/react-query";
-import { Newspaper, AlertCircle } from "lucide-react";
+import { Newspaper, AlertCircle, ArrowRight } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { PageHeader } from "@/components/layout/PageHeader";
-import { NewsCard, type NewsArticle } from "@/components/cards/NewsCard";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
+import type { NewsArticle } from "@shared/schema";
+
+function formatDate(dateString: string): string {
+  const date = new Date(dateString);
+  return date.toLocaleDateString("sl-SI", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+}
 
 export default function Novice() {
   const { data: articles, isLoading, isError, refetch } = useQuery<NewsArticle[]>({
@@ -21,12 +30,15 @@ export default function Novice() {
       <section className="py-16">
         <Container>
           {isLoading ? (
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {[1, 2, 3].map((i) => (
-                <div key={i} className="space-y-4" data-testid={`skeleton-news-${i}`}>
-                  <Skeleton className="h-4 w-24" />
-                  <Skeleton className="h-6 w-full" />
-                  <Skeleton className="h-20 w-full" />
+            <div className="space-y-12">
+              {[1, 2].map((i) => (
+                <div key={i} className="flex flex-col gap-8 md:flex-row">
+                  <Skeleton className="aspect-video w-full rounded-2xl md:w-1/3" />
+                  <div className="flex-1 space-y-4">
+                    <Skeleton className="h-8 w-3/4" />
+                    <Skeleton className="h-4 w-24" />
+                    <Skeleton className="h-32 w-full" />
+                  </div>
                 </div>
               ))}
             </div>
@@ -54,9 +66,30 @@ export default function Novice() {
               </Button>
             </div>
           ) : articles && articles.length > 0 ? (
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="space-y-16">
               {articles.map((article) => (
-                <NewsCard key={article.id} article={article} />
+                <div key={article.id} className="flex flex-col gap-8 md:flex-row items-start">
+                  {article.imageUrl && (
+                    <div className="w-full md:w-1/3 shrink-0">
+                      <img
+                        src={article.imageUrl}
+                        alt={article.title}
+                        className="aspect-[16/10] w-full rounded-2xl object-cover shadow-sm"
+                      />
+                    </div>
+                  )}
+                  <div className="flex-1">
+                    <h2 className="font-serif text-3xl font-bold leading-tight text-slate-900">
+                      {article.title}
+                    </h2>
+                    <p className="mt-2 text-sm font-medium text-muted-foreground uppercase tracking-wider">
+                      {formatDate(article.publishedAt)}
+                    </p>
+                    <div className="mt-6 prose prose-slate max-w-none text-slate-700 leading-relaxed whitespace-pre-wrap font-sans text-lg">
+                      {article.content}
+                    </div>
+                  </div>
+                </div>
               ))}
             </div>
           ) : (
