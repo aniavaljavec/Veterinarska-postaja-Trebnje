@@ -5,12 +5,15 @@ import { Container } from "@/components/layout/Container";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { emergencyContacts, clinicAddress } from "@/data/hours";
 
+import contactBg from "@/assets/contact-bg.jpg";
+
 export default function Kontakt() {
   return (
     <>
       <PageHeader
         title="Kontaktirajte nas"
         subtitle="Pokličite nas, pošljite e-pošto ali nas obiščite v ambulanti."
+        backgroundImage={contactBg}
       />
 
       <section className="py-16">
