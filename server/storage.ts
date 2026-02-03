@@ -24,10 +24,57 @@ export class MemStorage implements IStorage {
     const sampleNews: NewsArticle[] = [
       {
         id: "1",
-        title: "Obvezno cepljenje goveda in drobnice proti modrikastemu jeziku",
-        excerpt: "V letu 2026 je uvedeno obvezno cepljenje goveda in drobnice proti modrikastemu jeziku (BTV). Cepljenje je predpisano proti serotipom BTV 3, 4 in 8.",
-        content: "Obveščamo vas, da je v Republiki Sloveniji v letu 2026 uvedeno obvezno cepljenje goveda in drobnice proti modrikastemu jeziku (BTV). Cepljenje je predpisano proti serotipom BTV 3, 4 in 8, ki se pojavljajo v Sloveniji in sosednjih državah. Vse živali morajo biti cepljene najpozneje do 24. aprila 2026.",
-        publishedAt: new Date().toISOString(),
+        title: "Obvezno cepljenje goveda in drobnice proti modrikastemu jeziku 2026",
+        excerpt: "Zaradi izbruha bolezni modrikastega jezika (BTV) v Sloveniji v letu 2025 ter z namenom zaščite drobnice in goveda bo v letu 2026 izvedeno obvezno cepljenje.",
+        content: `Zaradi izbruha bolezni modrikastega jezika (BTV) v Sloveniji v letu 2025 ter z namenom zaščite drobnice in goveda bo v letu 2026 izvedeno obvezno cepljenje goveda in drobnice.
+Republika Slovenija predpisuje cepljenje proti serotipom BTV 3, 4 in 8, ki se pojavljajo v Sloveniji in sosednjih državah EU.
+
+Rok in prijava na cepljenje
+🗓 Rok za cepljenje
+Vse živali morajo biti cepljene najkasneje do 24. aprila 2026.
+
+📝 Prijava na cepljenje
+Prijave so možne do 15. februarja 2026:
+- po telefonu: 07 348 21 22
+- preko spletnega obrazca: https://forms.gle/wcB3QY4Y2dc5nzzd6
+
+Kaj je bolezen modrikastega jezika?
+Modrikasti jezik (BTV) je virusna bolezen domačih in divjih prežvekovalcev, ki se ne prenaša neposredno med živalmi, temveč izključno s piki krvosesnih mušic iz rodu Culicoides.
+Mušice so najbolj aktivne od aprila do decembra, zato se bolezen pojavlja sezonsko. Zaradi tega je pravočasno cepljenje ključno, saj brez njega širjenja bolezni ni mogoče učinkovito preprečiti.
+
+Dovzetne živali
+Ovce so najbolj ogrožene in pogosto zbolijo v hudi, akutni obliki.
+Govedo in koze bolezen večinoma prebolijo v blažji obliki ali brez vidnih znakov, vendar lahko delujejo kot rezervoarji virusa in s tem širijo okužbo naprej.
+
+Klinični znaki bolezni
+V čredi običajno zbolijo posamezne živali. Najpogostejši znaki so:
+- povišana telesna temperatura
+- izcedek iz smrčka in slinjenje (penasta slina)
+- pordele očesne veznice
+- otekline ustnic, dlesni, jezika in ustne votline
+- razjede v ustni votlini in na smrčku, včasih tudi na vimenu
+- padec mlečnosti, mastitis
+- oteženo gibanje, motnje v reprodukciji
+- v hujših primerih tudi pogin
+
+Znaki so najizrazitejši pri ovcah, pri govedu pa bolezen pogosto poteka blago ali brez očitnih simptomov.
+
+Zdravljenje in ukrepi
+Ker gre za virusno bolezen, specifičnega zdravljenja ni. Izvaja se podporno zdravljenje za lajšanje kliničnih znakov.
+Ob sumu na BTV v čredi je potrebno nemudoma obvestiti veterinarja, ki svetuje glede nadaljnjih ukrepov.
+Ko je bolezen prisotna, je cepljenje edini in najučinkovitejši preventivni ukrep. Živali morajo biti cepljene tako, da razvijejo imunost pred začetkom sezone aktivnosti mušic, to je do konca aprila.
+
+O cepljenju
+Ovce: Cepljenje individualno označenih živali, starejših od 3 mesecev.
+Govedo: Cepljenje individualno označenih živali, starejših od 2 mesecev, ki do 24. 4. 2026 ne bodo šle v klavnico. 2 odmerka v razmaku 3 tednov.
+Koze: Enak protokol kot pri govedu. 2 odmerka v razmaku 3 tednov (2 ml subkutano).
+
+Kaj lahko storite?
+Pravočasno se prijavite na cepljenje pri pooblaščeni veterinarski organizaciji.
+Prijava do 15. februarja 2026:
+Telefon: 07 348 21 22
+Spletni obrazec: https://forms.gle/wcB3QY4Y2dc5nzzd6`,
+        publishedAt: "2026-01-01T08:00:00.000Z",
         isPublished: true,
       },
     ];
