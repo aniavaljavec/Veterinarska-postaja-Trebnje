@@ -13,7 +13,6 @@ export default function DelovniCas() {
     <>
       <PageHeader
         title="Delovni čas"
-        subtitle="Preverite naš urnik in nas obiščite v delovnem času ali nas pokličite v nujnih primerih."
         backgroundImage={hoursBg}
       />
 
