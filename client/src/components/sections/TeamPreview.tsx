@@ -48,29 +48,16 @@ export function TeamPreview() {
           <div className="hidden lg:block">
             <div className="relative">
               <div className="grid grid-cols-3 gap-3">
-                {teamMembers.slice(0, 6).map((member, index) => (
+                {teamMembers.filter(m => m.imageUrl).slice(0, 3).map((member, index) => (
                   <div
                     key={member.id}
-                    className={`aspect-square overflow-hidden rounded-lg ${
-                      index === 0 ? "col-span-2 row-span-2" : ""
-                    }`}
+                    className="aspect-square overflow-hidden rounded-lg"
                   >
-                    {member.imageUrl ? (
-                      <img
-                        src={member.imageUrl}
-                        alt={member.name}
-                        className="h-full w-full object-cover"
-                      />
-                    ) : (
-                      <div className="flex h-full w-full items-center justify-center bg-muted">
-                        <span className="font-serif text-2xl font-bold text-muted-foreground/50">
-                          {member.name
-                            .split(" ")
-                            .map((n) => n[0])
-                            .join("")}
-                        </span>
-                      </div>
-                    )}
+                    <img
+                      src={member.imageUrl}
+                      alt={member.name}
+                      className="h-full w-full object-cover"
+                    />
                   </div>
                 ))}
               </div>
