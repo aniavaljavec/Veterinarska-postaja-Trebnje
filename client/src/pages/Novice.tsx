@@ -102,6 +102,32 @@ export default function Novice() {
                         return line;
                       })}
                     </div>
+                    {article.id === "1" && (
+                      <div className="mt-12 space-y-6 border-t pt-8">
+                        <div>
+                          <p className="font-medium text-slate-900 mb-2">Več o bolezni si preberite na tej povezavi:</p>
+                          <a 
+                            href="https://www.gov.si/assets/organi-v-sestavi/UVHVVR/Bolezni-zivali/Bolezen-modrikastega-jezika/2026/Program-cepljenja_BTV-3-4-8_drobnica_govedo_2026_posodobitev-29.1.2026.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-primary hover:underline break-all"
+                          >
+                            https://www.gov.si/assets/organi-v-sestavi/UVHVVR/Bolezni-zivali/Bolezen-modrikastega-jezika/2026/Program-cepljenja_BTV-3-4-8_drobnica_govedo_2026_posodobitev-29.1.2026.pdf
+                          </a>
+                        </div>
+                        <div>
+                          <p className="font-medium text-slate-900 mb-2">Več o cepljenju si preberite tu:</p>
+                          <a 
+                            href="https://www.gov.si/assets/organi-v-sestavi/UVHVVR/Bolezni-zivali/Bolezen-modrikastega-jezika/2026/ObveznoCepljenjeBTV_WEB.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-primary hover:underline break-all"
+                          >
+                            https://www.gov.si/assets/organi-v-sestavi/UVHVVR/Bolezni-zivali/Bolezen-modrikastega-jezika/2026/ObveznoCepljenjeBTV_WEB.pdf
+                          </a>
+                        </div>
+                      </div>
+                    )}
                   </div>
                 </div>
               ))}
