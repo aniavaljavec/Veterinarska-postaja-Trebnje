@@ -68,24 +68,25 @@ export default function Novice() {
           ) : articles && articles.length > 0 ? (
             <div className="space-y-16">
               {articles.map((article) => (
-                <div key={article.id} className="flex flex-col gap-8 md:flex-row items-start">
-                  {article.imageUrl && (
-                    <div className="w-full md:w-1/3 shrink-0">
-                      <img
-                        src={article.imageUrl}
-                        alt={article.title}
-                        className="aspect-[16/10] w-full rounded-2xl object-cover shadow-sm"
-                      />
-                    </div>
-                  )}
-                  <div className="flex-1">
-                    <h2 className="font-serif text-3xl font-bold leading-tight text-slate-900">
-                      {article.title}
-                    </h2>
-                    <p className="mt-2 text-sm font-medium text-muted-foreground uppercase tracking-wider">
-                      {formatDate(article.publishedAt)}
-                    </p>
-                    <div className="mt-6 prose prose-slate max-w-none text-slate-700 leading-relaxed whitespace-pre-wrap font-sans text-lg">
+                <div key={article.id} className="block overflow-hidden">
+                  <h2 className="mb-4 font-serif text-3xl font-bold leading-tight text-slate-900">
+                    {article.title}
+                  </h2>
+                  <p className="mb-6 text-sm font-medium text-muted-foreground uppercase tracking-wider">
+                    {formatDate(article.publishedAt)}
+                  </p>
+                  
+                  <div className="flex flex-col gap-8">
+                    {article.imageUrl && (
+                      <div className="w-full md:float-left md:mr-8 md:mb-4 md:w-1/2 lg:w-2/5">
+                        <img
+                          src={article.imageUrl}
+                          alt={article.title}
+                          className="w-full rounded-2xl object-cover shadow-sm"
+                        />
+                      </div>
+                    )}
+                    <div className="prose prose-slate max-w-none text-slate-700 leading-relaxed whitespace-pre-wrap font-sans text-lg">
                       {article.content}
                     </div>
                   </div>
