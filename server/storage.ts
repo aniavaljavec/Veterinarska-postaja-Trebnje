@@ -36,7 +36,6 @@ Vse živali morajo biti cepljene najkasneje do 24. aprila 2026.
 📝 Prijava na cepljenje
 Prijave so možne do 15. februarja 2026:
 - po telefonu: 07 348 21 22
-- preko spletnega obrazca: https://forms.gle/wcB3QY4Y2dc5nzzd6
 
 Kaj je bolezen modrikastega jezika?
 Modrikasti jezik (BTV) je virusna bolezen domačih in divjih prežvekovalcev, ki se ne prenaša neposredno med živalmi, temveč izključno s piki krvosesnih mušic iz rodu Culicoides.
@@ -72,8 +71,7 @@ Koze: Enak protokol kot pri govedu. 2 odmerka v razmaku 3 tednov (2 ml subkutano
 Kaj lahko storite?
 Pravočasno se prijavite na cepljenje pri pooblaščeni veterinarski organizaciji.
 Prijava do 15. februarja 2026:
-Telefon: 07 348 21 22
-Spletni obrazec: https://forms.gle/wcB3QY4Y2dc5nzzd6`,
+Telefon: 07 348 21 22`,
         publishedAt: "2026-01-01T08:00:00.000Z",
         imageUrl: "/src/assets/btv-news.jpg",
         isPublished: true,
