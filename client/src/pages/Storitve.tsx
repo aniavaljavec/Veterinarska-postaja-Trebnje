@@ -25,12 +25,15 @@ const iconMap: Record<string, any> = {
   AlertCircle,
 };
 
+import servicesBg from "@/assets/services-bg.jpg";
+
 export default function Storitve() {
   return (
     <>
       <PageHeader
         title="Naše storitve"
-        description="Zagotavljamo celovito in strokovno veterinarsko oskrbo za vaše ljubljenčke z najsodobnejšo opremo."
+        subtitle="Zagotavljamo celovito in strokovno veterinarsko oskrbo za vaše ljubljenčke z najsodobnejšo opremo."
+        backgroundImage={servicesBg}
       />
 
       <section className="py-20">
