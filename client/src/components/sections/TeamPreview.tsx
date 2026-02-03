@@ -28,39 +28,6 @@ export function TeamPreview() {
               Naše poslanstvo je zagotoviti najboljšo možno oskrbo za vaše živali.
             </p>
 
-            <div className="mt-8">
-              <Card className="border-none bg-background shadow-md">
-                <CardContent className="flex items-center gap-4 p-4">
-                  <Avatar className="h-16 w-16 ring-2 ring-primary/20">
-                    {director.imageUrl ? (
-                      <AvatarImage
-                        src={director.imageUrl}
-                        alt={director.name}
-                        className="object-cover"
-                      />
-                    ) : null}
-                    <AvatarFallback className="bg-primary/10 text-lg font-semibold text-primary">
-                      {director.name
-                        .split(" ")
-                        .map((n) => n[0])
-                        .join("")}
-                    </AvatarFallback>
-                  </Avatar>
-                  <div className="flex-1">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h3 className="font-semibold">{director.name}</h3>
-                      <Badge variant="secondary" className="text-xs">
-                        Direktor
-                      </Badge>
-                    </div>
-                    <p className="text-sm text-muted-foreground">
-                      {director.title}
-                    </p>
-                  </div>
-                </CardContent>
-              </Card>
-            </div>
-
             <div className="mt-6 flex items-center gap-4">
               <div className="text-center">
                 <div className="font-serif text-3xl font-bold text-primary">
