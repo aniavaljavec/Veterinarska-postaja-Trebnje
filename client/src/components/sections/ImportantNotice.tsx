@@ -17,7 +17,7 @@ export function ImportantNotice() {
                 Pomembna obvestila
               </h2>
               <p className="mt-1 text-lg font-medium text-slate-900">
-                Obvezno cepljenje goveda in drobnice proti modrikastemu jeziku 2026
+                OBVEZNO CEPLJENJE GOVEDA IN DROBNICE PROTI MODRIKASTEMU JEZIKU 2026
               </p>
             </div>
           </div>

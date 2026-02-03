@@ -24,7 +24,7 @@ export class MemStorage implements IStorage {
     const sampleNews: NewsArticle[] = [
       {
         id: "1",
-        title: "Obvezno cepljenje goveda in drobnice proti modrikastemu jeziku 2026",
+        title: "OBVEZNO CEPLJENJE GOVEDA IN DROBNICE PROTI MODRIKASTEMU JEZIKU 2026",
         excerpt: "Zaradi izbruha bolezni modrikastega jezika (BTV) v Sloveniji v letu 2025 ter z namenom zaščite drobnice in goveda bo v letu 2026 izvedeno obvezno cepljenje.",
         content: `Zaradi izbruha bolezni modrikastega jezika (BTV) v Sloveniji v letu 2025 ter z namenom zaščite drobnice in goveda bo v letu 2026 izvedeno obvezno cepljenje goveda in drobnice.
 Republika Slovenija predpisuje cepljenje proti serotipom BTV 3, 4 in 8, ki se pojavljajo v Sloveniji in sosednjih državah EU.
