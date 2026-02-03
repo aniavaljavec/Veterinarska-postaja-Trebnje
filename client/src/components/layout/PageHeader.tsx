@@ -4,15 +4,18 @@ import headerBg from "@/assets/header-bg.jpg";
 interface PageHeaderProps {
   title: string;
   subtitle?: string;
+  backgroundImage?: string;
 }
 
-export function PageHeader({ title, subtitle }: PageHeaderProps) {
+export function PageHeader({ title, subtitle, backgroundImage }: PageHeaderProps) {
+  const headerBgSource = backgroundImage || headerBg;
+  
   return (
     <div className="relative overflow-hidden bg-slate-900 py-16 sm:py-24 lg:py-32">
       {/* Background Image with wash */}
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-80"
-        style={{ backgroundImage: `url(${headerBg})` }}
+        style={{ backgroundImage: `url(${headerBgSource})` }}
       />
       
       {/* Dark wash gradient to ensure readability */}

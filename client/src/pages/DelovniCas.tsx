@@ -6,12 +6,15 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { HoursTable } from "@/components/shared/HoursTable";
 import { emergencyContacts } from "@/data/hours";
 
+import hoursBg from "@/assets/hours-bg.jpg";
+
 export default function DelovniCas() {
   return (
     <>
       <PageHeader
         title="Delovni čas"
         subtitle="Preverite naš urnik in nas obiščite v delovnem času ali nas pokličite v nujnih primerih."
+        backgroundImage={hoursBg}
       />
 
       <section className="py-16">
