@@ -75,6 +75,7 @@ Prijava do 15. februarja 2026:
 Telefon: 07 348 21 22
 Spletni obrazec: https://forms.gle/wcB3QY4Y2dc5nzzd6`,
         publishedAt: "2026-01-01T08:00:00.000Z",
+        imageUrl: "/src/assets/btv-news.jpg",
         isPublished: true,
       },
     ];

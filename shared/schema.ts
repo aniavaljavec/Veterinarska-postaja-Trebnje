@@ -5,6 +5,7 @@ export const newsArticleSchema = z.object({
   title: z.string(),
   excerpt: z.string(),
   content: z.string(),
+  imageUrl: z.string().optional(),
   publishedAt: z.string(),
   isPublished: z.boolean(),
 });
