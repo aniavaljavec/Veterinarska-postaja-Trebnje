@@ -4,13 +4,11 @@ import { TeamMemberCard } from "@/components/cards/TeamMemberCard";
 import { ImageGallery } from "@/components/shared/ImageGallery";
 import { teamMembers } from "@/data/team";
 import operacijska1Img from "@/assets/operacijska_1.jpg";
-import operacijska2Img from "@/assets/operacijska_2.jpg";
 import rentgenImg from "@/assets/rentgen.jpg";
 import operacijska3Img from "@/assets/operacijska_3.jpg";
 
 const clinicImages = [
   { src: operacijska1Img, alt: "Operacijska soba" },
-  { src: operacijska2Img, alt: "Operacijska soba" },
   { src: rentgenImg, alt: "Rentgen" },
   { src: operacijska3Img, alt: "Operacijska soba" },
 ];
