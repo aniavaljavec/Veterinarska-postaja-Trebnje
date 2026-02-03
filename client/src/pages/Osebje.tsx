@@ -20,7 +20,7 @@ export default function Osebje() {
     <>
       <PageHeader
         title="Naša ekipa"
-        subtitle="Spoznajte ekipo izkušenih veterinarjev in strokovnjakov, ki skrbijo za zdravje vaših živali."
+        subtitle="Spoznajte ekipo izkušenih veterinarjev, ki skrbijo za zdravje vaših živali."
         backgroundImage={teamBg}
       />
 

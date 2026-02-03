@@ -114,7 +114,7 @@ export const services: Service[] = [
     id: "diagnostika",
     icon: "Camera",
     title: "Slikovna diagnostika",
-    description: "Natančen vpogled v notranjost telesa z RTG in ultrazvočnimi preiskavami.",
+    description: "RTG in ultrazvočne preiskave.",
     fullDescription: "Veterinarska slikovna diagnostika je ključna veja veterinarske medicine, ki nam omogoča vpogled v notranjost telesa živali brez kirurškega posega ter s tem postavitev natančne diagnoze. S pomočjo sodobnih in neinvazivnih tehnik lahko opazujemo organe, kosti, mehka tkiva ter morebitne nepravilnosti, ki jih s kliničnim pregledom ni mogoče zaznati.\n\nNa veterinarski postaji Trebnje uporabljamo slikovno diagnostiko (rentgensko slikanje in ultrazvok) za podporo diagnostiki, spremljanje zdravljenja in načrtovanje kirurških posegov. Poleg tega sodelujemo s specialisti, da lahko zagotovimo visokokakovostne slikovne preiskave.",
     reasons: [
       "Odkrivanje tumorjev, okužb ali vnetij",
