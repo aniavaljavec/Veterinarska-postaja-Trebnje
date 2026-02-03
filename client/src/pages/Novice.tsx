@@ -24,7 +24,6 @@ export default function Novice() {
     <>
       <PageHeader
         title="Novice in obvestila"
-        subtitle="Spremljajte najnovejše novice, obvestila in informacije o naših storitvah."
       />
       <section className="py-16">
         <Container>
