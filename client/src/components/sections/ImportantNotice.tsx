@@ -21,7 +21,7 @@ export function ImportantNotice() {
               </p>
             </div>
           </div>
-          <Link href="/novice/1">
+          <Link href="/novice">
             <Button variant="destructive" size="lg" className="group" data-testid="button-notice-link">
               Preberite več
               <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
