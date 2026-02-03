@@ -26,7 +26,6 @@ export default function Novice() {
         title="Novice in obvestila"
         subtitle="Spremljajte najnovejše novice, obvestila in informacije o naših storitvah."
       />
-
       <section className="py-16">
         <Container>
           {isLoading ? (
@@ -72,7 +71,7 @@ export default function Novice() {
                   <h2 className="mb-4 font-serif text-3xl font-bold leading-tight text-slate-900">
                     {article.title}
                   </h2>
-                  <p className="mb-6 text-sm font-medium text-muted-foreground uppercase tracking-wider">
+                  <p className="mb-6 text-sm font-medium uppercase tracking-wider text-[#4b90a4]">
                     {formatDate(article.publishedAt)}
                   </p>
                   
