@@ -11,12 +11,12 @@ export function PageHeader({ title, subtitle }: PageHeaderProps) {
     <div className="relative overflow-hidden bg-slate-900 py-16 sm:py-24 lg:py-32">
       {/* Background Image with wash */}
       <div 
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-20"
+        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-80"
         style={{ backgroundImage: `url(${headerBg})` }}
       />
       
       {/* Dark wash gradient to ensure readability */}
-      <div className="absolute inset-0 z-10 bg-gradient-to-b from-slate-900/60 via-slate-900/40 to-slate-900/60" />
+      <div className="absolute inset-0 z-10 bg-gradient-to-b from-slate-900/40 via-slate-900/20 to-slate-900/40" />
 
       <Container className="relative z-20">
         <h1
