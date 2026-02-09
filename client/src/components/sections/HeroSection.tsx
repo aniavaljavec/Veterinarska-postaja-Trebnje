@@ -29,7 +29,7 @@ export function HeroSection() {
           <p
             className="mt-6 text-lg leading-relaxed text-muted-foreground sm:text-xl"
             data-testid="text-hero-subtitle"
-          >Strokovna veterinarska oskrba hišnih živali in živine. Skupaj z vami že od leta 1960.</p>
+          >Strokovna veterinarska oskrba hišnih živali in živine. Skupaj z vami že od leta 1979.</p>
 
           <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
             <a href={`tel:${emergencyContacts.mainPhone.replace(/\s/g, "")}`}>
