@@ -1,13 +1,14 @@
-import dionizijImg from "@assets/dionizij_valjavec.jpg";
-import damjanImg from "@assets/damjan_mismas.jpg";
-import tinaImg from "@assets/tina_kovac.jpg";
-import maruskaImg from "@assets/maruska_ratkai.jpg";
+import dionizijImg from "../assets/dionizij_new.jpg";
+import damjanImg from "../assets/damjan_new.jpg";
+import tinaImg from "../assets/tina_new.jpg";
+import maruskaImg from "../assets/maruska_new.jpg";
+import groupImg from "../assets/group_new.jpg";
 
 export interface TeamMember {
   id: string;
   name: string;
   title: string;
-  specialty: "terenski" | "mešana praksa" | "mala praksa" | "tehnik";
+  specialty: "terenski" | "mešana praksa" | "mala praksa" | "tehnik" | "skupina";
   imageUrl?: string;
   phone?: string;
   isDirector?: boolean;
@@ -83,5 +84,10 @@ export const teamMembers: TeamMember[] = [
     phone: "07 348 21 22",
   },
 ];
+
+export const groupPhoto = {
+  imageUrl: groupImg,
+  caption: "Kolektiv Veterinarske postaje Trebnje"
+};
 
 export const getDirector = () => teamMembers.find((m) => m.isDirector);
