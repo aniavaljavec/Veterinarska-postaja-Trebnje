@@ -73,7 +73,7 @@ export function Header() {
             />
           </Link>
 
-          <nav className="hidden items-center gap-1 lg:flex" data-testid="nav-desktop">
+          <nav className="hidden items-center gap-1 md:flex" data-testid="nav-desktop">
             {navLinks.map((link) => (
               <Link key={link.href} href={link.href}>
                 <Button
@@ -89,7 +89,7 @@ export function Header() {
           </nav>
 
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
-            <SheetTrigger asChild className="lg:hidden">
+            <SheetTrigger asChild className="md:hidden">
               <Button variant="ghost" size="icon" data-testid="button-mobile-menu">
                 <Menu className="h-5 w-5" />
                 <span className="sr-only">Odpri meni</span>
