@@ -85,18 +85,39 @@ Več o cepljenju si preberite tu:
       },
       {
         id: "2",
-        title: "NOVOST: SODOBNA DIAGNOSTIKA V NAŠI AMBULANTI",
-        excerpt: "V Veterinarski postaji Trebnje smo posodobili našo diagnostično opremo za še boljšo oskrbo vaših ljubljenčkov.",
-        content: `Z veseljem vas obveščamo, da smo našo ambulanto opremili z najnovejšo diagnostično opremo. Nova pridobitev nam omogoča hitrejšo in natančnejšo diagnostiko, kar je ključno za uspešno zdravljenje.
+        title: "JAVNI POZIV: SOFINANCIRANJE STERILIZACIJE IN KASTRACIJE MAČK 2026",
+        excerpt: "Subvencionirane storitve sterilizacije in kastracije za mačke iz občin Trebnje, Mirna, Mirna Peč in Šentrupert.",
+        content: `Občine Trebnje, Mirna, Mirna Peč in Šentrupert so zagotovile sredstva za sofinanciranje sterilizacije in kastracije mačk za prebivalce navedenih občin.
+Do subvencionirane storitve so upravičeni vsi lastniki mačk s stalnim prebivališčem v eni izmed omenjenih občin. Posegi se izvajajo na Veterinarski postaji Trebnje.
 
-### Kaj prinaša nova oprema?
-- **Digitalni rentgen:** Hitrejši zajem slik z manj sevanja.
-- **Sodobni ultrazvok:** Boljši vpogled v notranje organe.
-- **Laboratorijske analize:** Rezultati krvi v nekaj minutah.
+Sofinanciranje velja za največ dve (2) živali na posameznega lastnika oziroma gospodinjstvo. Pogoj za uveljavitev subvencije je izpolnjena obveznost registracije hišne živali v skladu z veljavno zakonodajo.
 
-Naš cilj je zagotoviti vrhunsko oskrbo, zato nenehno vlagamo v znanje in tehnologijo. Vabljeni, da nas obiščete!`,
-        publishedAt: "2026-02-15T10:00:00.000Z",
-        imageUrl: "/src/assets/clinic-equipment.jpg",
+Subvencijo lahko lastniki koristijo od dneva objave poziva do 30. 10. 2026 oziroma do porabe razpoložljivih sredstev. V primeru predčasne porabe sredstev bodo občine zaključek poziva objavile na svojih spletnih straneh.
+
+### Višina doplačila lastnika po sofinanciranju znaša:
+* **Občina Mirna Peč:**
+  20,00 € za sterilizacijo mačke
+  15,00 € za kastracijo mačka
+* **Občina Šentrupert:**
+  25,00 € za sterilizacijo mačke
+  20,00 € za kastracijo mačka
+* **Občini Mirna in Trebnje:**
+  30,00 € za sterilizacijo mačke
+  25,00 € za kastracijo mačka
+
+Za poseg se je potrebno predhodno naročiti na telefonsko številko **07 348 21 22**.
+
+Ob obisku je obvezno predložiti veljaven osebni dokument.
+
+Prijavni obrazec je dostopen na spletnih straneh posameznih občin ali na Veterinarski postaji Trebnje.
+
+### Javni pozivi posameznih občin:
+* **Občina Trebnje:** [Povezava](https://trebnje.si/subvencioniranje-storitev-sterilizacije-mack-in-kastracije-mackov)
+* **Občina Mirna:** [Povezava](https://www.mirna.si/DownloadFile?id=878848)
+* **Občina Mirna Peč:** [Povezava](https://www.mirnapec.si/objava/1228123)
+* **Občina Šentrupert:** [Povezava](https://www.sentrupert.si/objava/1241853)`,
+        publishedAt: "2026-02-24T09:00:00.000Z",
+        imageUrl: "/src/assets/sofinanciranje-mack-2026.png",
         isPublished: true,
       }
     ];
