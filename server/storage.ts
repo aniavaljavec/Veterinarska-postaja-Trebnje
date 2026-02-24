@@ -80,7 +80,7 @@ Več o bolezni si preberite na tej povezavi:
 Več o cepljenju si preberite tu:
 [Obvezno cepljenje BTV info](https://www.gov.si/assets/organi-v-sestavi/UVHVVR/Bolezni-zivali/Bolezen-modrikastega-jezika/2026/ObveznoCepljenjeBTV_WEB.pdf)`,
         publishedAt: "2026-01-01T08:00:00.000Z",
-        imageUrl: "/src/assets/btv-news.jpg",
+        imageUrl: "/assets/btv-news.jpg",
         isPublished: true,
       },
       {
@@ -117,7 +117,7 @@ Prijavni obrazec je dostopen na spletnih straneh posameznih občin ali na Veteri
 * **Občina Mirna Peč:** [Povezava](https://www.mirnapec.si/objava/1228123)
 * **Občina Šentrupert:** [Povezava](https://www.sentrupert.si/objava/1241853)`,
         publishedAt: "2026-02-24T09:00:00.000Z",
-        imageUrl: "/src/assets/sofinanciranje-mack-2026.png",
+        imageUrl: "/assets/sofinanciranje-mack-2026.png",
         isPublished: true,
       }
     ];
