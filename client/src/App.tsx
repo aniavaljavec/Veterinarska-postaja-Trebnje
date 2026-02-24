@@ -11,6 +11,7 @@ import ServiceDetail from "@/pages/ServiceDetail";
 import Osebje from "@/pages/Osebje";
 import DelovniCas from "@/pages/DelovniCas";
 import Novice from "@/pages/Novice";
+import NoviceDetail from "@/pages/NoviceDetail";
 import Kontakt from "@/pages/Kontakt";
 import NotFound from "@/pages/not-found";
 
@@ -25,6 +26,7 @@ function Router() {
         <Route path="/osebje" component={Osebje} />
         <Route path="/delovni-cas" component={DelovniCas} />
         <Route path="/novice" component={Novice} />
+        <Route path="/novice/:id" component={NoviceDetail} />
         <Route path="/kontakt" component={Kontakt} />
         <Route component={NotFound} />
       </Switch>
