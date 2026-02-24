@@ -17,7 +17,7 @@ export function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/60 to-background/20 dark:from-background/90 dark:via-background/75 dark:to-background/40" />
       </div>
       <Container className="relative">
-        <div className="flex min-h-[70vh] flex-col justify-center py-16 lg:max-w-2xl lg:py-24">
+        <div className="flex min-h-[85vh] flex-col justify-center py-16 lg:max-w-2xl lg:py-24">
           <h1
             className="font-serif text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl"
             data-testid="text-hero-title"
