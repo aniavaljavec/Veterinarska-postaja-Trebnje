@@ -1,27 +1,49 @@
-import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import { Container } from "@/components/layout/Container";
-import { Button } from "@/components/ui/button";
 import vaccinationImg from "@/assets/vaccination-notice.png";
+import catNoticeImg from "@/assets/sofinanciranje-notice.png";
 
 export function ImportantNotice() {
   return (
-    <section className="bg-destructive/5 py-12 border-y border-destructive/10" data-testid="section-important-notice">
+    <section className="py-16 lg:py-24" data-testid="section-news-ads">
       <Container>
-        <div className="flex flex-col items-center gap-8">
-          <div className="w-full max-w-4xl overflow-hidden rounded-2xl shadow-lg border border-destructive/20">
-            <img 
-              src={vaccinationImg} 
-              alt="Obvezno cepljenje goveda in drobnice v letu 2026 - Prijava na cepljenje za modrikasti jezik" 
-              className="w-full h-auto"
-            />
-          </div>
-          
-          <Link href="/novice">
-            <Button variant="destructive" size="lg" className="group h-12 px-8 text-lg" data-testid="button-notice-link">
-              Preberite več
-              <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-            </Button>
+        <div className="mb-12 text-center">
+          <h2 className="font-serif text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+            Novice in oglasi
+          </h2>
+        </div>
+
+        <div className="grid gap-8 md:grid-cols-2">
+          {/* First Notice: Blue Tongue */}
+          <Link href="/novice/1">
+            <div className="group relative cursor-pointer overflow-hidden rounded-2xl shadow-lg transition-all hover:shadow-xl border border-slate-200">
+              <img 
+                src={vaccinationImg} 
+                alt="Obvezno cepljenje goveda in drobnice v letu 2026" 
+                className="w-full h-auto transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors duration-300 group-hover:bg-black/40">
+                <span className="translate-y-4 font-semibold text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                  Preberi več
+                </span>
+              </div>
+            </div>
+          </Link>
+
+          {/* Second Notice: Cat Sterilization */}
+          <Link href="/novice/2">
+            <div className="group relative cursor-pointer overflow-hidden rounded-2xl shadow-lg transition-all hover:shadow-xl border border-slate-200">
+              <img 
+                src={catNoticeImg} 
+                alt="Sofinanciranje sterilizacije in kastracije mačk 2026" 
+                className="w-full h-auto transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 flex items-center justify-center bg-black/0 transition-colors duration-300 group-hover:bg-black/40">
+                <span className="translate-y-4 font-semibold text-white opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                  Preberi več
+                </span>
+              </div>
+            </div>
           </Link>
         </div>
       </Container>
