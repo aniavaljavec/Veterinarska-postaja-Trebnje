@@ -1,7 +1,13 @@
 import { useQuery } from "@tanstack/react-query";
 import { useRoute } from "wouter";
+import { AlertCircle, ArrowLeft } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { PageHeader } from "@/components/layout/PageHeader";
+import { Skeleton } from "@/components/ui/skeleton";
+import { Button } from "@/components/ui/button";
+import type { NewsArticle } from "@shared/schema";
+import ReactMarkdown from "react-markdown";
+
 function formatDate(dateString: string): string {
   const date = new Date(dateString);
   return date.toLocaleDateString("sl-SI", {
