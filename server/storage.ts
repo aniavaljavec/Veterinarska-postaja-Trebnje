@@ -34,7 +34,7 @@ Republika Slovenija predpisuje cepljenje proti serotipom BTV 3, 4 in 8, ki se po
 Vse živali morajo biti cepljene najkasneje do 24. aprila 2026.
 
 📝 **Prijava na cepljenje**
-Prijave so možne do 15. februarja 2026:
+Prijave so možne do 1. marca 2026:
 - po telefonu: **07 348 21 22**
 
 ### Kaj je bolezen modrikastega jezika?
