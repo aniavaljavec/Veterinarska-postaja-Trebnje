@@ -70,7 +70,7 @@ Ko je bolezen prisotna, je cepljenje edini in najučinkovitejši preventivni ukr
 
 ### Kaj lahko storite?
 Pravočasno se prijavite na cepljenje pri pooblaščeni veterinarski organizaciji.
-Prijava do 15. februarja 2026:
+Prijava do 1. aprila 2026:
 **Telefon: 07 348 21 22**
 
 ---
