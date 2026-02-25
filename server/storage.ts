@@ -90,8 +90,6 @@ Več o cepljenju si preberite tu:
         content: `Občine Trebnje, Mirna, Mirna Peč in Šentrupert so zagotovile sredstva za sofinanciranje sterilizacije in kastracije mačk za prebivalce navedenih občin.
 Do subvencionirane storitve so upravičeni vsi lastniki mačk s stalnim prebivališčem v eni izmed omenjenih občin. Posegi se izvajajo na Veterinarski postaji Trebnje.
 
-Sofinanciranje velja za največ dve (2) živali na posameznega lastnika oziroma gospodinjstvo. Pogoj za uveljavitev subvencije je izpolnjena obveznost registracije hišne živali v skladu z veljavno zakonodajo.
-
 Subvencijo lahko lastniki koristijo od dneva objave poziva do 30. 10. 2026 oziroma do porabe razpoložljivih sredstev. V primeru predčasne porabe sredstev bodo občine zaključek poziva objavile na svojih spletnih straneh.
 
 ### Višina doplačila lastnika po sofinanciranju znaša:
