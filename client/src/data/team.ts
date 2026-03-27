@@ -1,7 +1,12 @@
 import dionizijImg from "../assets/dionizij_new.jpg";
 import damjanImg from "../assets/damjan_new.jpg";
 import tinaImg from "../assets/tina_new.jpg";
+import tomazImg from "../assets/tomaz_new.jpg";
+import laraImg from "../assets/lara_new.jpg";
 import maruskaImg from "../assets/maruska_new.jpg";
+import mihaImg from "../assets/miha_new.jpg";
+import vesnaImg from "../assets/vesna_new.jpg";
+import anjaImg from "../assets/anja_new.jpg";
 import groupImg from "../assets/group_new.jpg";
 
 export interface TeamMember {
@@ -52,6 +57,7 @@ export const teamMembers: TeamMember[] = [
     name: "Tomaž Lončar",
     title: "dr. vet. med., mala praksa",
     specialty: "mala praksa",
+    imageUrl: tomazImg,
     phone: "07 348 21 22",
   },
   {
@@ -59,6 +65,7 @@ export const teamMembers: TeamMember[] = [
     name: "Lara Zavrnik",
     title: "dr. vet. med., mala praksa",
     specialty: "mala praksa",
+    imageUrl: laraImg,
     phone: "07 348 21 22",
   },
   {
@@ -74,6 +81,7 @@ export const teamMembers: TeamMember[] = [
     name: "Miha Kališek",
     title: "vet. tehnik",
     specialty: "tehnik",
+    imageUrl: mihaImg,
     phone: "041 619 574",
   },
   {
@@ -81,6 +89,7 @@ export const teamMembers: TeamMember[] = [
     name: "Vesna Mandelj",
     title: "vet. tehnik",
     specialty: "tehnik",
+    imageUrl: vesnaImg,
     phone: "07 348 21 22",
   },
   {
@@ -88,6 +97,7 @@ export const teamMembers: TeamMember[] = [
     name: "Anja Valjavec",
     title: "študentka veterinarske medicine",
     specialty: "študentka",
+    imageUrl: anjaImg,
   },
 ];
 
