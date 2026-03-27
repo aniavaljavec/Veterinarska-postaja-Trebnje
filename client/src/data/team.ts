@@ -8,7 +8,7 @@ export interface TeamMember {
   id: string;
   name: string;
   title: string;
-  specialty: "terenski" | "mešana praksa" | "mala praksa" | "tehnik" | "skupina";
+  specialty: "terenski" | "mešana praksa" | "mala praksa" | "tehnik" | "skupina" | "študentka";
   imageUrl?: string;
   phone?: string;
   isDirector?: boolean;
@@ -82,6 +82,12 @@ export const teamMembers: TeamMember[] = [
     title: "vet. tehnik",
     specialty: "tehnik",
     phone: "07 348 21 22",
+  },
+  {
+    id: "10",
+    name: "Anja Valjavec",
+    title: "študentka veterinarske medicine",
+    specialty: "študentka",
   },
 ];
 

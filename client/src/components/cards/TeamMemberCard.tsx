@@ -27,6 +27,8 @@ function getSpecialtyLabel(specialty: TeamMember["specialty"]): string {
       return "Mala praksa";
     case "tehnik":
       return "Tehnik";
+    case "študentka":
+      return "Študentka";
     default:
       return specialty;
   }
