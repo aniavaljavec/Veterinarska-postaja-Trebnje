@@ -78,7 +78,7 @@ export const teamMembers: TeamMember[] = [
   },
   {
     id: "8",
-    name: "Miha Kališek",
+    name: "Mihael Kališek",
     title: "vet. tehnik",
     specialty: "tehnik",
     imageUrl: mihaImg,
